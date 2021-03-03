@@ -4,7 +4,8 @@
 
 ### Installation Process:
 Follow the steps showed in the YouTube Video below (Link Given):<br/>
-Link: [Installation](https://youtu.be/CAexSdMCuGg)
+Video Link: [Installation](https://youtu.be/CAexSdMCuGg)
+Blog Page: [Installation](http://www.mindsensors.com/blog/how-to/linking-javadoc-in-eclipse)
 
 ### Using JavaDoc:
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from Java source codes using “JavaDoc” documentation tool (Link Given):<br/>
