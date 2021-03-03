@@ -14,7 +14,7 @@ Blog Page: [Installation](http://www.mindsensors.com/blog/how-to/linking-javadoc
 ![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install5.png)
 ![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install6.png)
 ![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install7.png)
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install8.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/View%20Javadocs%20in%20the%20editor%EF%BB%BF.png)
 
 ### Using JavaDoc:
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from Java source codes using “JavaDoc” documentation tool (Link Given):<br/>
