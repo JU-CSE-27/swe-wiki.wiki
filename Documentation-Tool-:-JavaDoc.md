@@ -23,7 +23,7 @@ Blog Page: [Using JavaDoc](https://www.geeksforgeeks.org/what-is-javadoc-tool-an
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
-![Capture](https://user-images.githubusercontent.com/34968056/91026460-94e91f00-e61c-11ea-8f11-e316d9e8c1c2.JPG)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/using-javadoc-in-code.gif)
 
-#### HTML Documentation:
-![Capture2](https://user-images.githubusercontent.com/34968056/91026465-974b7900-e61c-11ea-9af3-102573a10de8.JPG)
+#### View Javadocs in the editor﻿:
+![Capture2](https://github.com/TazelHossan/swe-wiki/blob/main/resources/View Javadocs in the editor﻿.png)
