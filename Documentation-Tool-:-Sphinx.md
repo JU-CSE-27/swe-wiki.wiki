@@ -1,4 +1,6 @@
 # Documentation Tool:  Sphinx
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/sphinx.jpeg)
+
 ### Installation Process:
 Follow the steps showed in the YouTube Video below (Link Given):<br/>
 Link: [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)
