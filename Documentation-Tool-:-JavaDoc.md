@@ -18,7 +18,8 @@ Blog Page: [Installation](http://www.mindsensors.com/blog/how-to/linking-javadoc
 
 ### Using JavaDoc:
 Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from Java source codes using “JavaDoc” documentation tool (Link Given):<br/>
-Link: [Using JavaDoc](https://youtu.be/CAexSdMCuGg)
+Video Link: [Using JavaDoc](https://youtu.be/CAexSdMCuGg)
+Blog Page: [Using JavaDoc](https://www.geeksforgeeks.org/what-is-javadoc-tool-and-how-to-use-it/)
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
