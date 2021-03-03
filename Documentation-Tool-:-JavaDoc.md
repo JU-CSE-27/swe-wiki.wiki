@@ -26,4 +26,4 @@ Blog Page: [Using JavaDoc](https://www.geeksforgeeks.org/what-is-javadoc-tool-an
 ![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/using-javadoc-in-code.gif)
 
 #### View Javadocs in the editor﻿:
-![Capture2](https://github.com/TazelHossan/swe-wiki/blob/main/resources/View Javadocs in the editor﻿.png)
+![Capture2](https://github.com/TazelHossan/swe-wiki/blob/main/resources/View-Javadocs-in-the-editor%EF%BB%BF.png)
