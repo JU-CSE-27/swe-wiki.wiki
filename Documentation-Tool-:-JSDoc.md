@@ -8,15 +8,15 @@
 * [Installation](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#installation)
 * [Usage](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#usage) <br/>
        [] [Document](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#document)<br/>
-       [] Export
-       [] Export files or folders
-       [] Export all files recursively
-       [] Use a configuration file
-* Other cool stuff about JSDoc
-       [] Built-in support in VSCode
-       [] Use a custom layout
-       [] JSDoc and Swagger
-       [] Know any other interesting JSDoc feature?
+       [] [Export]()<br/>
+       [] [Export files or folders]()<br/>
+       [] [Export all files recursively]()<br/>
+       [] [Use a configuration file]()<br/>
+* [Other cool stuff about JSDoc]()<br/>
+       [] [Built-in support in VSCode]()<br/>
+       [] [Use a custom layout]()<br/>
+       [] [JSDoc and Swagger]()<br/>
+       [] [Know any other interesting JSDoc feature?]()<br/>
 
 
 
