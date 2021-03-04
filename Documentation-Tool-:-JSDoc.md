@@ -6,8 +6,8 @@
 
 ### Table of contents
 * Installation
-* Usage
-       [x] Document
+* Usage <br/>
+       * Document
        [] Export
        [] Export files or folders
        [] Export all files recursively
