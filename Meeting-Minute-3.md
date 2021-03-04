@@ -1,7 +1,7 @@
-**Date/Location:** 03-March-2021 <br/>
+**Date/Location:** 04-March-2021 <br/>
 **Attendees:**  Munia(MIM), Tazel (TH), Sohana (RRS) <br/>
-**Start Time:** 8.00pm<br/>
-**End Time:** 10.10pm<br/>
+**Start Time:** 10.00am<br/>
+**End Time:** 11.00pm<br/>
 
 Decisions
 =========
