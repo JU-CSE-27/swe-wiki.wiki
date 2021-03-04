@@ -4,7 +4,7 @@
 
  Information Updates/Reminders 
 ============================= 
-* The next 1 weeks, we are going to work on a SRS Model.
+* The next 1 week, we are going to work on a SRS Model.
 
 
 Decisions Needed 
