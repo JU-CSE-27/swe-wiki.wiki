@@ -1,18 +1,38 @@
 # Documentation Tool:  JSDoc
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/JSDoc.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc.png)
 
 
 ### Installation Process:
 Follow the steps showed in the YouTube Video below (Link Given):<br/>
-Link: [Installation](https://www.youtube.com/watch?v=klNmZOOpSos)
+Video Link: [Installation](https://youtu.be/YK-GurROGIg) <br/>
+Github Page: [Installation](https://github.com/jsdoc/jsdoc)<br/>
 
-### Using Sphinx:
-Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from python source codes using “Sphnix” documentation tool (Link Given):<br/>
-Link: [Using Sphinx](https://www.youtube.com/watch?v=PJ9nM7HoQ-Y&fbclid=IwAR0STmIME5cZv0O-qqnKFojjjGu2IyjCuYAfFmpWMkWSrhkQXiSNDJ87h-0)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install1.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install2.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install3.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install4.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install5.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install6.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc-install7.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/View%20Javadocs%20in%20the%20editor%EF%BB%BF.png)
+
+### Using JSDoc:
+Follow the steps showed in the YouTube Video below to have an idea about how to generate documentation from Java source codes using “JavaDoc” documentation tool (Link Given):<br/>
+Video Link: [Using JSDoc](https://youtu.be/Nqv6UkTROak)
+Blog Page: [Using JSDoc](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf)
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
-![Capture](https://user-images.githubusercontent.com/34968056/91026460-94e91f00-e61c-11ea-8f11-e316d9e8c1c2.JPG)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/using-javadoc-in-code.gif)
 
-#### HTML Documentation:
-![Capture2](https://user-images.githubusercontent.com/34968056/91026465-974b7900-e61c-11ea-9af3-102573a10de8.JPG)
+#### Other cool stuff about JSDoc Built in support in VSCode﻿:
+* A snippet that builds the JSDoc annotation structure for you when you type /** (and then press enter) before a function declaration.
+![Capture2](https://github.com/TazelHossan/swe-wiki/blob/main/resources/JSDoc1.gif)
+
+* Rich hover information
+![Capture2](https://github.com/TazelHossan/swe-wiki/blob/main/resources/JSDoc2.gif)
+
+* Info about the function signature as you're using it
+![Capture2](https://github.com/TazelHossan/swe-wiki/blob/main/resources/JSDoc3.gif)
+
+### Note: For more info about JSDoc support in VSCode check [VSCode docs](https://code.visualstudio.com/docs/languages/javascript#_jsdoc-support).
