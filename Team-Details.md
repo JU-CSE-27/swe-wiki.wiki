@@ -1,8 +1,8 @@
 ![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/Dept_CSE_JU.png)
 
-Mushfika Ikfat Munia (MIM) <br/>
-Tazel Hossan(TH)<br/> 
-Manas Sarker Akash(MSA) <br/>
-Rubaiya Reza Sohana(RRS)<br/>
-Tabia Tanzin Prama(TTP)<br/>
-Israt Jahan Munny(IJM)
+Mushfika Ikfat Munia (MIM) - 2319 <br/>
+Tazel Hossan(TH) - 1921<br/> 
+Manas Sarker Akash(MSA) - 2321 <br/>
+Rubaiya Reza Sohana(RRS) - 316<br/>
+Tabia Tanzin Prama(TTP) - 309<br/>
+Israt Jahan Munny(IJM) - 2520
