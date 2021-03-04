@@ -5,9 +5,9 @@
 #### In this post I'll try to cover everything you need to know to get started with JSDoc. I'll also share with you some other cool stuff I learned about #### it that you might find useful.
 
 ### Table of contents
-* Installation
+* [Installation](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#installation)
 * Usage <br/>
-       * Document
+       [] [Document]()
        [] Export
        [] Export files or folders
        [] Export all files recursively
