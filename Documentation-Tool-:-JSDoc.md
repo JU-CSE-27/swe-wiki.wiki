@@ -6,8 +6,8 @@
 
 ### Table of contents
 * [Installation](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#installation)
-* Usage <br/>
-       [] [Document]()
+* [Usage](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#usage) <br/>
+       [] [Document](https://dev.to/paulasantamaria/document-your-javascript-code-with-jsdoc-2fbf#document)<br/>
        [] Export
        [] Export files or folders
        [] Export all files recursively
