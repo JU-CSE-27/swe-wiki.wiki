@@ -7,7 +7,7 @@
 ### Table of contents
 * Installation
 * Usage
-       [] Document
+       [x] Document
        [] Export
        [] Export files or folders
        [] Export all files recursively
