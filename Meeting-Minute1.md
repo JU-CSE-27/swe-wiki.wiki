@@ -1,36 +1,17 @@
-# Date : 28/02/2021
-# Location : Based On Google Meet
- # Attendees: Mushfika Ikfat Munia (MIM), Tazel Hossan(TH), Manas Sarker Akash(MSA) , Rubaiya Reza Sohana(RRS), Tabia Tanzin Prama(TTP), Israt Jahan Munny(IJM)
-# Start Time: 6:30 pm
-# End Time: 8:00 pm
+**Date/Location:** 03-March-2021 <br/>
+**Attendees:**  Munia(MIM), Tazel (TH), Sohana (RRS) <br/>
+**Start Time:** 8.00pm<br/>
+**End Time:** 10.10pm<br/>
 
 Decisions
-============
-
- Python, Java,PHP, JS, React. 
- Django
+=========
+*  JavaDoc, Sphnix, JSDoc are selected for the project as documentation tools. 
 
 Actions
-=========
-Find out Best Programming Language
-Framework Selection
-Study Documentation Tool
-Study Coding Standard
+=======
+* Study on React.
 
 
-# Date : 02/03/2021
-# Location : Based On Google Meet
-# Attendees: Mushfika Ikfat Munia (MIM), Tazel Hossan(TH), Rubaiya Reza Sohana(RRS)
-# Start Time: 1:00 pm
-# End Time: 2:00 pm
-
-Decisions
-============
-
-Documentation Tools
-
-Actions
-=========
-Study on Documentation Tool
-
-
+|           Action          |     Allocated team member(s)    |  deadline  |
+|:-------------------------:|:-------------------------------:|:----------:|
+| Get knowladge React       | MIM, TH, RRS                    | 05/03/2021 |
