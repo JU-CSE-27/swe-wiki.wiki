@@ -32,7 +32,7 @@ Blog Page: [Using JSDoc](https://dev.to/paulasantamaria/document-your-javascript
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/using-javadoc-in-code.gif)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/jsdoc-code.png)
 
 #### Other cool stuff about JSDoc Built in support in VSCode﻿:
 * A snippet that builds the JSDoc annotation structure for you when you type /** (and then press enter) before a function declaration.
