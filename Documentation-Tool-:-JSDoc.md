@@ -1,5 +1,5 @@
 # Documentation Tool:  JSDoc
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/javadoc.png)
+![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/JSDoc.png)
 
 
 ### Installation Process:
