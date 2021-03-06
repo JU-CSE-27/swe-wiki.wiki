@@ -15,13 +15,13 @@ Decisions Needed
 
 General Items 
 ============= 
-* Allocate two members ( RJS, TTP ) to complete the followings.<br/>
-  1. Introduction <br/>
-     1.1 Purpose <br/>
-     1.2 Intended Audience <br/>
-     1.3 Intended Use <br/>
-     1.4 Product Scope <br/>
-     1.5 Risk Definitions <br/>
+* Allocate two members ( RJS, TTP ) to complete the followings. <br/>
+   1. Introduction <br/>
+      1.1 Purpose <br/>
+      1.2 Intended Audience <br/>
+      1.3 Intended Use <br/>
+      1.4 Product Scope <br/>
+      1.5 Risk Definitions <br/>
 
 * Allocate three members ( MIM, TH, MSA) to complete the followings.<br/>
    2. Overall Description <br/>
