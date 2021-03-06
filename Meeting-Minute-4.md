@@ -1,4 +1,4 @@
-**Date/Location:** 06-March-2021 <br/>
+**Date/Location:** 06-March-2021, Google Meet <br/>
 **Attendees:**  Munia (MIM), Tazel (TH), Sohana (RRS), Munni (IJM), Prama (TTP), Akash (MSA) <br/>
 **Start Time:** 7.00 p.m. <br/>
 **End Time:** 8.30 p.m. <br/>
