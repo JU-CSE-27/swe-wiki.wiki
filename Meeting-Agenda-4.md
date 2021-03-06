@@ -15,7 +15,7 @@ Decisions Needed
 
 General Items 
 ============= 
-* Allocate two members ( RJS, TTP ) to complete the followings. <br/>
+* Allocate two members ( RJS, TTP ) to complete the followings.
    <br/>1. Introduction <br/>
       1.1 Purpose <br/>
       1.2 Intended Audience <br/>
