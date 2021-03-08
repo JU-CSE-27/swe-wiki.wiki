@@ -10,16 +10,16 @@ The Software Requirements Specification will be used by administrators of the so
 # Intended Use: <br>
 The main objective of this software is to provide easy assistance to both the customer as well as the seller with proper database and information.<br>
 The software provides the following facilities to the administrator:<br>
-  •	Administrator can add, edit and delete product from database <br>
-  •	Administrator can add and see the delivery report to the database <br>
+*       Administrator can add, edit and delete product from database <br>
+*       Administrator can add and see the delivery report to the database <br>
 <br>
  The software provides the following facilities to the customer:<br>
-  •	The customers register with their details and get authentication for an authorized logging <br>
-  •	Customer are provided with up-to-date information on the products available by category<br>
-  •	Using shopping cart, see the item selected appears in the shopping <br>
-  •	Select the shipping option for the item purchased <br>
-  •	Using payment options, use either online model or offline models<br>
-  •	After buying and making payment the products are sent to customer's address<br>
+*       The customers register with their details and get authentication for an authorized logging <br>
+*   	Customer are provided with up-to-date information on the products available by category<br>
+*   	Using shopping cart, see the item selected appears in the shopping <br>
+*   	Select the shipping option for the item purchased <br>
+*   	Using payment options, use either online model or offline models<br>
+*   	After buying and making payment the products are sent to customer's address<br>
 <br>
 # Product scope:<br>
 
@@ -39,9 +39,11 @@ The software provides the following facilities to the administrator:<br>
 * 	 Adequate payment mechanism and gateway for all popular credit cards and others relevant payment options.<br>
 
 <br>
+
 # Risk definition:<br>
 
 The typical risks that an e-commerce organization will encounter are:<br>
+
 ### Online Security Breach:<br>
 One of the biggest problems that come with the online world is its security risks. There are many threats that are present in the digital universe. Hackers can breach the network and gain unprecedented access to sensitive information such as company data and customer’s credit card information. Our e-commerce website must be adequately protected.<br>
 
