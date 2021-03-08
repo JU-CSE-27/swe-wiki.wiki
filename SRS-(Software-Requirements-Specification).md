@@ -9,18 +9,19 @@ The purpose of this Software Requirements Specification is to verify all the spe
 The Software Requirements Specification will be used by administrators of the software, business analysts (BAs), project managers (PMs), developers, QA/QC engineers, users (sellers and buyers), marketing staffs, testers, investors etc. <br>
 # Intended Use: <br>
 The main objective of this software is to provide easy assistance to both the customer as well as the seller with proper database and information.<br>
-The software provides the following facilities to the administrator:<br>
-*       Administrator can add, edit and delete product from database <br>
-*       Administrator can add and see the delivery report to the database <br>
-<br>
- The software provides the following facilities to the customer:<br>
-*       The customers register with their details and get authentication for an authorized logging <br>
-*   	Customer are provided with up-to-date information on the products available by category<br>
-*   	Using shopping cart, see the item selected appears in the shopping <br>
-*   	Select the shipping option for the item purchased <br>
-*   	Using payment options, use either online model or offline models<br>
-*   	After buying and making payment the products are sent to customer's address<br>
-<br>
+ 
+The software provides the following facilities to the administrator:
+* 	Administrator can add, edit and delete product from database
+* 	Administrator can add and see the delivery report to the database
+
+ The software provides the following facilities to the customer:
+* 	The customers register with their details and get authentication for an authorized logging
+* 	Customer are provided with up-to-date information on the products available by category
+* 	Using shopping cart, see the item selected appears in the shopping 
+* 	Select the shipping option for the item purchased 
+* 	Using payment options, use either online model or offline models
+* 	After buying and making payment the products are sent to customer's address
+
 # Product scope:<br>
 
 * 	Secure registration and profile management facilities for customers.<br>
@@ -33,10 +34,10 @@ The software provides the following facilities to the administrator:<br>
 * 	Regular updates to registered customers about new arrivals, sale and offers.<br>
 * 	Strategic data and graph for administrators and seller about the most popular items in each category.<br>
 * 	Maintaining database of regular customers and products for different needs.<br>
-* 	 Employees are responsible for internal affairs like processing orders, assure home delivery, getting customer’s delivery time feedback, 
-         uploading order's status and answering client’s queries.<br>
-* 	 Feedback mechanism, where customer can give feedback for the product or service which they purchased.<br>
-* 	 Adequate payment mechanism and gateway for all popular credit cards and others relevant payment options.<br>
+* 	Employees are responsible for internal affairs like processing orders, assure home delivery, getting customer’s delivery time feedback, 
+        uploading order's status and answering client’s queries.<br>
+* 	Feedback mechanism, where customer can give feedback for the product or service which they purchased.<br>
+* 	Adequate payment mechanism and gateway for all popular credit cards and others relevant payment options.<br>
 
 <br>
 
