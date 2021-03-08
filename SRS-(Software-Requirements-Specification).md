@@ -10,35 +10,37 @@ The Software Requirements Specification will be used by administrators of the so
 # Intended Use: <br>
 The main objective of this software is to provide easy assistance to both the customer as well as the seller with proper database and information.<br>
 The software provides the following facilities to the administrator:<br>
-* •	Administrator can add, edit and delete product from database <br>
-* •	Administrator can add and see the delivery report to the database <br>
+  •	Administrator can add, edit and delete product from database <br>
+  •	Administrator can add and see the delivery report to the database <br>
 <br>
  The software provides the following facilities to the customer:<br>
-* •	The customers register with their details and get authentication for an authorized logging <br>
-* •	Customer are provided with up-to-date information on the products available by category<br>
-* •	Using shopping cart, see the item selected appears in the shopping <br>
-* •	Select the shipping option for the item purchased <br>
-* •	Using payment options, use either online model or offline models<br>
-* •	After buying and making payment the products are sent to customer's address<br>
+  •	The customers register with their details and get authentication for an authorized logging <br>
+  •	Customer are provided with up-to-date information on the products available by category<br>
+  •	Using shopping cart, see the item selected appears in the shopping <br>
+  •	Select the shipping option for the item purchased <br>
+  •	Using payment options, use either online model or offline models<br>
+  •	After buying and making payment the products are sent to customer's address<br>
 <br>
 # Product scope:<br>
-* 	Secure registration and profile management facilities for customers.<br>
-* 	Comprehensive product details with product categorizations.<br>
-* 	Product searching facilities for easy and quick access to products and services.<br>
-* 	Dynamic product recommendations mechanism for individual user.<br>
-* 	Creating a Shopping cart so that customers can shop several items   and checkout finally with entire shopping carts.<br>
-* 	Providing multiple shipping methods with online tracking of shipment.<br>
-* 	Uploading Most purchased Items in each category of products.<br>
-* 	Regular updates to registered customers about new arrivals, sale and offers.<br>
-* 	Strategic data and graph for administrators and seller about the most popular items in each category.<br>
-* 	Maintaining database of regular customers and products for different needs.<br>
-* 	 Employees are responsible for internal affairs like processing orders, assure home delivery, getting customer’s delivery time feedback, 
+
+* 	Secure registration and profile management facilities for customers.<br>
+* 	Comprehensive product details with product categorizations.<br>
+* 	Product searching facilities for easy and quick access to products and services.<br>
+* 	Dynamic product recommendations mechanism for individual user.<br>
+* 	Creating a Shopping cart so that customers can shop several items   and checkout finally with entire shopping carts.<br>
+* 	Providing multiple shipping methods with online tracking of shipment.<br>
+* 	Uploading Most purchased Items in each category of products.<br>
+* 	Regular updates to registered customers about new arrivals, sale and offers.<br>
+* 	Strategic data and graph for administrators and seller about the most popular items in each category.<br>
+* 	Maintaining database of regular customers and products for different needs.<br>
+* 	 Employees are responsible for internal affairs like processing orders, assure home delivery, getting customer’s delivery time feedback, 
          uploading order's status and answering client’s queries.<br>
-* 	 Feedback mechanism, where customer can give feedback for the product or service which they purchased.<br>
-* 	 Adequate payment mechanism and gateway for all popular credit cards and others relevant payment options.<br>
+* 	 Feedback mechanism, where customer can give feedback for the product or service which they purchased.<br>
+* 	 Adequate payment mechanism and gateway for all popular credit cards and others relevant payment options.<br>
 
 <br>
 # Risk definition:<br>
+
 The typical risks that an e-commerce organization will encounter are:<br>
 ### Online Security Breach:<br>
 One of the biggest problems that come with the online world is its security risks. There are many threats that are present in the digital universe. Hackers can breach the network and gain unprecedented access to sensitive information such as company data and customer’s credit card information. Our e-commerce website must be adequately protected.<br>
@@ -51,10 +53,10 @@ Just like a brick-and-mortar store, vendor disputes can be quite tricky. There a
 ### Shipment Problems<br>
 E-commerce means hiring a courier service to deliver products from seller to the customer. The speed of delivery is one aspect that can boost customer retention and loyalty.<br>
 Many problems can go wrong with a sketchy courier service:<br>
-* 	Huge shipping fees<br>
-* 	Packages not arriving on time<br>
-* 	Packages not even arriving<br>
-* 	Packages with damaged goods inside<br>
-* 	Packages going to the wrong address<br>
+* 	Huge shipping fees<br>
+* 	Packages not arriving on time<br>
+* 	Packages not even arriving<br>
+* 	Packages with damaged goods inside<br>
+* 	Packages going to the wrong address<br>
 ### Credit Card Scams<br>
 It is common for e-commerce websites to deal with stolen credit card information. Hackers, thieves, and frauds can easily use a credit card that is not theirs to complete a transaction.<br> 
