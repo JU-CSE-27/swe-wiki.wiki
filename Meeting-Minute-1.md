@@ -1,4 +1,4 @@
-**Date/Location:** 20-March-2021 <br/>
+**Date/Location:** 20-February-2021 <br/>
 **Attendees:**  Munia(MIM), Sohana (RRS), Munny (IJM), Prema(TTP) <br/>
 **Start Time:** 8.00pm<br/>
 **End Time:** 10.10pm<br/>
@@ -14,4 +14,4 @@ Actions
 
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Making User story         | MIM, IJM, RRS, TTP, MSA         | 03/02/2021 |
+| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
