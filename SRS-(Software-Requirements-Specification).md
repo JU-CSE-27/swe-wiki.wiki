@@ -255,5 +255,14 @@ option.
 * The system provide digital image for each product in the product catalog.
 * The system provide multi language support.
 * The system is easy to upgrade.
+# Appendix A <br>
+## Glossary:
+* **DAA**—digital asset analysis; a function that involves collection of data about the digital asset ( metadata ) and, if the asset is a text document, 
+  various indexes that identify its contents (full-text, semantic, ontological).
+* **DAL**—digital asset loading; a function that facilitates the selection and loading of digital assets.
+* **DAR**—digital asset repository; stores digital assets along with their metadex.
+* **Metadex**-a combination of metadata and indexes used to identify and search digital assets.
+* **Repository**—a central place where data is stored and maintained; it can be either remote or local to the user or system.
+
 
 
