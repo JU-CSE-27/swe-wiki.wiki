@@ -65,7 +65,7 @@ Many problems can go wrong with a sketchy courier service:<br>
 It is common for e-commerce websites to deal with stolen credit card information. Hackers, thieves, and frauds can easily use a credit card that is not theirs to complete a transaction.<br> 
 # Overall Description<br>
 # Functional Requirements:<br>
-As a user, I can exchange a product with a nearest user.
+### As a user, I can exchange a product with a nearest user.
 ## Success:<br>
 * You can exchange your old products with anyone in the site.
 * You can sale your used product.
@@ -73,7 +73,7 @@ As a user, I can exchange a product with a nearest user.
 * Showing the message-“No match found”.
 * No internet connection
 * The page can’t load
-As a user, I want to know about the payment methods.
+### As a user, I want to know about the payment methods.
 ## Success:<br>
 * You can pay by using credit card.
 * You can pay by Bkash.
@@ -85,7 +85,7 @@ As a user, I want to know about the payment methods.
 * No internet connection
 * This page can’t be load
 
-As a user, I want a conditional refund of a product.
+### As a user, I want a conditional refund of a product.
 ## Success:<br>
 * You can get refunded if you want.
 * In exchange of the product within several days, you can get conditional
@@ -93,7 +93,7 @@ refunded.
 ## Failure:<br>
 * Connection is lost
 * Can’t load this page• Please log in to get refund
-As a user, I want to search  product so that I can find my required product easily.  
+### As a user, I want to search  product so that I can find my required product easily.  
 ## Success:<br>
 * You can search your product by category name.  
 * You can search your product by product name.
@@ -104,7 +104,7 @@ As a user, I want to search  product so that I can find my required product easi
 * Please login to search product.
 * Get message-“No match is found”.
 
-As a user, I want to see recommended products so that I can choose best option easily. 
+### As a user, I want to see recommended products so that I can choose best option easily. 
 
 ## Success:<br>
 * You can see your favorite product based on your selection for recommendation.  
@@ -117,7 +117,7 @@ As a user, I want to see recommended products so that I can choose best option e
 * Please connect to the internet.
 * Please login for recommendation.
 * You have to must select or search or order product or add product in whishlist  for recommendation.
-As a user, I want to see the description about products.
+### As a user, I want to see the description about products.
 
 ## Success:<br>
 * You can see the best product description.
@@ -133,7 +133,7 @@ As a user, I want to see the description about products.
 
 
 
-As a user, I want to see separately the old and new products.
+### As a user, I want to see separately the old and new products.
 
 ## Success:<br>
 
@@ -147,7 +147,7 @@ As a user, I want to see separately the old and new products.
 * Please login to see separately the old and new products.
 * “Product is not available”.
 
-As a user, I want to get delivery report so that I can get delivery info.
+### As a user, I want to get delivery report so that I can get delivery info.
 ## Success:<br>
 * You can get conformation massage of order place.
 * You can get required delivery time info.
@@ -158,7 +158,7 @@ As a user, I want to get delivery report so that I can get delivery info.
 * Please provide valid address.
 * Please provide valid mobile number.
 
-As a user, I want to see shipping system so that I can choose best
+### As a user, I want to see shipping system so that I can choose best
 option.
 ## Success:<br>
 * You can see several shipping options.
@@ -170,7 +170,7 @@ option.
 * Please provide valid address.
 * Get message-“No match is found”.
 
-As a user, I want to see the ongoing offers easily so that I will be benefited.
+### As a user, I want to see the ongoing offers easily so that I will be benefited.
 ## Success:<br>
 * You can check the ongoing offer.
 * You can recommend any offer.
@@ -180,7 +180,7 @@ As a user, I want to see the ongoing offers easily so that I will be benefited.
 * Please login to see ongoing offer.
 * Not available any offer on this product.
 
-As a user, I want an options to review and report a product so that I can share
+### As a user, I want an options to review and report a product so that I can share
 my experience with others.
 ## Success:<br>
 * You can review a product or company whether the product is good or bad.
@@ -199,25 +199,25 @@ my experience with others.
 
 
 
-Non-functional Requirements:
-Performance Requirements:
-•	Sign in within 25 seconds.
-•	Receive confirmation email within 3 minutes.
-•	Search results shown within 15 seconds.
-•	Validate credit card within 5 seconds.
-•	Support 200 customers logged at the same time.
+# Non-functional Requirements:
+## Performance Requirements:
+* Sign in within 25 seconds.
+* Receive confirmation email within 3 minutes.
+* Search results shown within 15 seconds.
+* Validate credit card within 5 seconds.
+* Support 200 customers logged at the same time.
 
-Security Requirements:
-•	System will use secure database.
-•	Normal users can just read or write information but they can not edit or modify existing information except their personal information
-Safety Requirements:
-•	Database may get crushed at any certain time due to virus or operating system failure. There for it is required to take the database backup so that the database is not lost.
-Quality Requirements:
-•	The system is easy to use.
-•	The system will be easy to learn how to operate it.
-•	The system provide uniform look and feel between all the web pages.
-•	The system provide digital image for each product in the product catalog.
-•	The system provide multi language support.
-•	The system is easy to upgrade.
+## Security Requirements:
+* System will use secure database.
+* Normal users can just read or write information but they can not edit or modify existing information except their personal information
+## Safety Requirements:
+* Database may get crushed at any certain time due to virus or operating system failure. There for it is required to take the database backup so that the database is not lost.
+## Quality Requirements:
+* The system is easy to use.
+* The system will be easy to learn how to operate it.
+* The system provide uniform look and feel between all the web pages.
+* The system provide digital image for each product in the product catalog.
+* The system provide multi language support.
+* The system is easy to upgrade.
 
 
