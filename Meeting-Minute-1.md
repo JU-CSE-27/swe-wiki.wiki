@@ -15,3 +15,7 @@ Actions
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
 | Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
+| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
+| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
+| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
+| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
