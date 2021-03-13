@@ -64,21 +64,21 @@ Many problems can go wrong with a sketchy courier service:<br>
 ### Credit Card Scams<br>
 It is common for e-commerce websites to deal with stolen credit card information. Hackers, thieves, and frauds can easily use a credit card that is not theirs to complete a transaction.<br> 
 # Overall Description<br>
-Functional Requirements:
+# Functional Requirements:<br>
 As a user, I can exchange a product with a nearest user.
-Success:
-• You can exchange your old products with anyone in the site.
-• You can sale your used product.
-Failure:
-• Showing the message-“No match found”.
-• No internet connection
-• The page can’t load
+## Success:<br>
+* You can exchange your old products with anyone in the site.
+* You can sale your used product.
+## Failure:<br>
+* Showing the message-“No match found”.
+* No internet connection
+* The page can’t load
 As a user, I want to know about the payment methods.
-Success:
+## Success:
 • You can pay by using credit card.
 • You can pay by Bkash.
 • You can pay cash on delivery.
-Failure:
+## Failure:
 • Showing the message-“Enter valid mobile no or pin number”
 • Card is declined
 • There is no bkash account for this number or haven’t sufficient balance
