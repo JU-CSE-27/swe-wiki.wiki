@@ -64,6 +64,42 @@ Many problems can go wrong with a sketchy courier service:<br>
 ### Credit Card Scams<br>
 It is common for e-commerce websites to deal with stolen credit card information. Hackers, thieves, and frauds can easily use a credit card that is not theirs to complete a transaction.<br> 
 # Overall Description<br>
+This section includes details about what is and is not expected of our E-commerce system in addition to which cases are intentionally unsupported and assumptions that will be used in the creation of the E-commerce system.
+## 2.1	Product Perspective<br>
+E-commerce system is an online marketplace where sellers can sell and promote their products and buyers can buy and post their demanded products in our site .This site supports also a number of functions ( Such as Product Recommendation System, Exchange offer, Lottery Offer etc. )for both of them.The website must be available to any customer who has internet connected devices. As stated by the customer, there are no hardware or software requirements beyond these including .<br>
+## 2.2	User Classes and Characteristics<br>
+
+## 2.3	User Needs
+*       Sometimes many people don’t have enough time to go for shopping.Through this system they can easily find their desired products .
+*       Through this system people can exchange their old products and can also sell it.
+*       People can also request for any kind of products
+*       In case of product’s delivery, any customer’s desire is to get the product fast.In this case this system will help to make the fastest delivery.
+## 2.4	Operating Environment
+Operating environment for the E-commerce system is as listed below :
+*       First it will operate on Internet explorer version 6 and Google Chrome. In next increment it will browse other browsers like Mozilla, Firefox and 
+        for their different version also.
+*       Firebase : We will use Firebase as a database for storing data in our project.
+*       Distributed database : We will use Github for Distributing the data.
+*       Operating System : It can be open on android, ios, windows as well as Mac. But we recommend android and windows .
+*       Ram : The RAM should be at least 1GB. But we recommend 2GB or more for better performance. .
+*       Platform: .net/Java/JavaScript/PHP
+*       Graphics: The video device should support graphics. For the clear view of graphics and to see video latest flash player should be installing.
+## 2.5	Constraints
+*       Limited to HTTP and HTTPS.
+*       Real life credit card validation and Banking system is not implemented.
+*       There is no maintainability of backup so availability will get affected.
+*       No multilingual support.
+*       The system may not behave correctly when used with Internet Explorer other than Google Chrome .
+*       The system may not work correctly in cases when security is a concern.
+*       For the password, a sufficient number of characters and contains not only lowercase letters but also capitals, numbers, and in some cases, 
+        symbols.
+## 2.6	Assumptions
+*       Provider’s Perspective : We have assumed that our E-commerce site will be running on a properly working web server and database system with an 
+        Internet connection that allows this system to perform all communications with clients.
+*       Client’s Perspective : We have assumed that all of our clients have at least one smart phone to browse this site. The users are capable of open 
+        and login in their own accounts in this online platform.
+*       All things will be happen according to the plan inshallah.
+
 # Functional Requirements:<br>
 ### As a user, I can exchange a product with a nearest user.
 ## Success:<br>
