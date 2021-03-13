@@ -70,7 +70,7 @@ E-commerce system is an online marketplace where sellers can sell and promote th
 ## 2.2	User Classes and Characteristics<br>
 
 ## 2.3	User Needs
-*       Sometimes many people don’t have enough time to go for shopping.Through this system they can easily find their desired products .
+* Sometimes many people don’t have enough time to go for shopping.Through this system they can easily find their desired products 
 *       Through this system people can exchange their old products and can also sell it.
 *       People can also request for any kind of products
 *       In case of product’s delivery, any customer’s desire is to get the product fast.In this case this system will help to make the fastest delivery.
