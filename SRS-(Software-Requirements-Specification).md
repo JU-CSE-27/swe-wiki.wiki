@@ -180,8 +180,8 @@ option.
 * Please login to see ongoing offer.
 * Not available any offer on this product.
 
-### As a user, I want an options to review and report a product so that I can share
-my experience with others.
+### As a user, I want an options to review and report a product so that I can sharemy experience with others.
+
 ## Success:<br>
 * You can review a product or company whether the product is good or bad.
 * You can see the others product review.
