@@ -74,126 +74,126 @@ As a user, I can exchange a product with a nearest user.
 * No internet connection
 * The page can’t load
 As a user, I want to know about the payment methods.
-## Success:
-• You can pay by using credit card.
-• You can pay by Bkash.
-• You can pay cash on delivery.
-## Failure:
-• Showing the message-“Enter valid mobile no or pin number”
-• Card is declined
-• There is no bkash account for this number or haven’t sufficient balance
-• No internet connection
-• This page can’t be load
+## Success:<br>
+* You can pay by using credit card.
+* You can pay by Bkash.
+* You can pay cash on delivery.
+## Failure:<br>
+* Showing the message-“Enter valid mobile no or pin number”
+* Card is declined
+* There is no bkash account for this number or haven’t sufficient balance
+* No internet connection
+* This page can’t be load
 
 As a user, I want a conditional refund of a product.
-Success:
-• You can get refunded if you want.
-• In exchange of the product within several days, you can get conditional
+## Success:<br>
+* You can get refunded if you want.
+* In exchange of the product within several days, you can get conditional
 refunded.
-Failure:
-• Connection is lost
-• Can’t load this page• Please log in to get refund
+## Failure:<br>
+* Connection is lost
+* Can’t load this page• Please log in to get refund
 As a user, I want to search  product so that I can find my required product easily.  
-  Success:
-•	You can search your product by category name.  
-•	You can search your product by product name.
-•	You can search your product from your search history.
+## Success:<br>
+* You can search your product by category name.  
+* You can search your product by product name.
+* You can search your product from your search history.
 
-Failure:
-•	Please connect to the internet.
-•	Please login to search product.
-•	Get message-“No match is found”.
+## Failure:<br>
+* Please connect to the internet.
+* Please login to search product.
+* Get message-“No match is found”.
 
 As a user, I want to see recommended products so that I can choose best option easily. 
 
-Success:
-•	You can see your favorite product based on your selection for recommendation.  
-•	You can get best suggestions for your product based on your order.
-•	You can get best suggestions based on your search.
-•	You can get best suggestion based on your wishlist.
-•	You get notification for recommended product.
-•	You can block any product recommendation.
-   Failure:
-•	Please connect to the internet.
-•	Please login for recommendation.
-•	You have to must select or search or order product or add product in whishlist  for recommendation.
+## Success:<br>
+* You can see your favorite product based on your selection for recommendation.  
+* You can get best suggestions for your product based on your order.
+* You can get best suggestions based on your search.
+* You can get best suggestion based on your wishlist.
+* You get notification for recommended product.
+* You can block any product recommendation.
+## Failure:<br>
+* Please connect to the internet.
+* Please login for recommendation.
+* You have to must select or search or order product or add product in whishlist  for recommendation.
 As a user, I want to see the description about products.
 
-Success:
-• You can see the best product description.
-• You can see the ingredients and materials of that product. You will know the using procedure of that product.
+## Success:<br>
+* You can see the best product description.
+* You can see the ingredients and materials of that product. You will know the using procedure of that product.
 
-• Video description will also be added.
-• Authenticity will be shown.
+* Video description will also be added.
+* Authenticity will be shown.
 
-Failure:
-•	Please connect to the internet.
-•	Please login to see product description.
-•	“Description is not available”.
+## Failure:<br>
+* Please connect to the internet.
+* Please login to see product description.
+* “Description is not available”.
 
 
 
 As a user, I want to see separately the old and new products.
 
-Success:
+## Success:<br>
 
-• You can get old products.
-• You can get new products.
-• You can get an offer or a new price for your old products.
-• Authenticity will be shown.
+* You can get old products.
+* You can get new products.
+* You can get an offer or a new price for your old products.
+* Authenticity will be shown.
 
-Failure:
-•	Please connect to the internet.
-•	Please login to see separately the old and new products.
-•	“Product is not available”.
+## Failure:<br>
+* Please connect to the internet.
+* Please login to see separately the old and new products.
+* “Product is not available”.
 
 As a user, I want to get delivery report so that I can get delivery info.
-Success:
-• You can get conformation massage of order place.
-• You can get required delivery time info.
-• You can get latest status of order.
-• You can get successful/ failure product delivery report.
-Failure:
-• Please connect to the internet.
-• Please provide valid address.
-• Please provide valid mobile number.
+## Success:<br>
+* You can get conformation massage of order place.
+* You can get required delivery time info.
+* You can get latest status of order.
+* You can get successful/ failure product delivery report.
+## Failure:
+* Please connect to the internet.
+* Please provide valid address.
+* Please provide valid mobile number.
 
 As a user, I want to see shipping system so that I can choose best
 option.
-Success:
-• You can see several shipping options.
-• You can get shipping procedure info.
-• You can get required shipping time info.
-Failure:
-• Please connect to the internet.
-• Please select a item to deliver.
-• Please provide valid address.
-• Get message-“No match is found”.
+## Success:<br>
+* You can see several shipping options.
+* You can get shipping procedure info.
+* You can get required shipping time info.
+## Failure:<br>
+* Please connect to the internet.
+* Please select a item to deliver.
+* Please provide valid address.
+* Get message-“No match is found”.
 
 As a user, I want to see the ongoing offers easily so that I will be benefited.
-Success:
-•	You can check the ongoing offer.
-•	You can recommend any offer.
-•	You can get new notifications of new offers.
-Failure:
-•	Please connect to the internet.
-•	Please login to see ongoing offer.
-•	Not available any offer on this product.
+## Success:<br>
+* You can check the ongoing offer.
+* You can recommend any offer.
+* You can get new notifications of new offers.
+## Failure:<br>
+* Please connect to the internet.
+* Please login to see ongoing offer.
+* Not available any offer on this product.
 
 As a user, I want an options to review and report a product so that I can share
 my experience with others.
-Success:
-•	You can review a product or company whether the product is good or bad.
-•	You can see the others product review.
-•	You can comment on others product review.
-•	You can report a product whether the product is bad.
-•	You can get reply on your report from seller.
-Failure:
-•	Please connect to the internet.
-•	Please login to report.
-•	Please login to give review.
-•	There is no shipping history in your account of this product so you can’t
-•	report this product.
+## Success:<br>
+* You can review a product or company whether the product is good or bad.
+* You can see the others product review.
+* You can comment on others product review.
+* You can report a product whether the product is bad.
+* You can get reply on your report from seller.
+## Failure:<br>
+* Please connect to the internet.
+* Please login to report.
+* Please login to give review.
+* There is no shipping history in your account of this product so you can’t
+* report this product.
 
 
 
