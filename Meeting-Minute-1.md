@@ -12,10 +12,10 @@ Actions
 * We have studied that as a user what he/she expects from our E-commerce site 
 
 
-|           Action          |     Allocated team member(s)    |  deadline  |
-|:-------------------------:|:-------------------------------:|:----------:|
-| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
-| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
-| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
-| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
-| Making User story         | MIM, IJM, RRS, TTP, MSA         | 22/02/2021 |
+|           Action                                |     Allocated team member(s)    |  deadline  |
+|:-----------------------------------------------:|:-------------------------------:|:----------:|
+| User story (Search &Recommend Products)         |  IJM                            | 22/02/2021 |
+| Offer, Review & Report                          |  RRS                            | 22/02/2021 |
+| Product description and sorting products        |  MSA                            | 22/02/2021 |
+| Exchange, Red User Info, Payment and Cashback   | MIM                             | 22/02/2021 |
+| Shipping, Delivery Report                       |  TTP                            | 22/02/2021 |
