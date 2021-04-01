@@ -69,6 +69,21 @@ This section includes details about what is and is not expected of our E-commerc
 E-commerce system is an online marketplace where sellers can sell and promote their products and buyers can buy and post their demanded products in our site .This site supports also a number of functions ( Such as Product Recommendation System, Exchange offer, Lottery Offer etc. )for both of them.The website must be available to any customer who has internet connected devices. As stated by the customer, there are no hardware or software requirements beyond these including .<br>
 ## 2.2	User Classes and Characteristics<br>
 
+1.	System	-   It will be the system administrator class He will  maintain the overall web store<br>
+2.	login	-This class will make login of customers and merchants<br> 
+3.	customer	-It includes the people who will purchase the things. It will save the attributes of product sale.<br>
+
+4.	Merchant -	It includes the people who upload their products on the web<br>
+5.	recommendation-	It recommends to user for choosing their best products.<br>
+6.	Exchanging-	    It includes the people who upload their    products on the web<br>
+7.	Offers	-	It includes the people who upload their products on the web.<br>
+
+
+⇒ The user should be familiar with the shopping mall related terminology like Shopping Cart/Checking Out/ Transaction etc.<br>
+⇒ The user should have access to the internet.<br>
+⇒ The user should be familiar with at least one browser<br>
+
+
 ## 2.3	User Needs
 * Sometimes many people don’t have enough time to go for shopping.Through this system they can easily find their desired products 
 * Through this system people can exchange their old products and can also sell it.
