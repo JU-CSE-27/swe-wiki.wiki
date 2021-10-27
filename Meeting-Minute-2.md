@@ -5,7 +5,7 @@
 
 Decisions
 =========
-*  Python, Java,PHP, JS, React are selected for the project. 
+*  Python, PHP, JS, React are selected for the project. 
 *  Django is selected as a FrameWork.
 
 Actions
