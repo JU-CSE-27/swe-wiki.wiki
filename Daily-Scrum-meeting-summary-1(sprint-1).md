@@ -1,4 +1,4 @@
-# Meeting Agenda
+# Scrum Summary
 #### Date/Location: 03-January-2022, Google Meet
 ####Frequency: Daily
 ####Meeting length: 10 minutes 
