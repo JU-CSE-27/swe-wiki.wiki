@@ -1,7 +1,7 @@
 **Date/Location:** 03-Jan-2022 <br/>
 **Attendees:**  Munia(MIM), Tazel (TH), Sohana (RRS), Prema (TTP), Munny (IJM), Akash (MSA) <br/>
-**Start Time:** 9.00pm<br/>
-**End Time:** 9.15pm<br/>
+**Start Time:** 9.00am<br/>
+**End Time:** 9.15am<br/>
 
 Decisions
 =========
