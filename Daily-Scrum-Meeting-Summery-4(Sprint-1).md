@@ -4,8 +4,13 @@ Date/Location: 05-January-2022, Google Meet
 Daily task Progress:
 
 IJM-  Working on image uploading from admin to user interface environment.
+
 RZS- Working on image uploading from admin to user interface environment.
+
 MSA-  Working on image uploading from admin to user interface environment.
+
 MIM-  Working on image uploading from admin to user interface environment.
+
 TTP- Working on image uploading from admin to user interface environment.
+
 TH-  Working on image uploading from admin to user interface environment.
