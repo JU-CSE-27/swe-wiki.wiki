@@ -1,5 +1,5 @@
 # Meeting Agenda
-#### Date/Location: 3-January-2022, Café, JU 
+#### Date/Location: 3-January-2022,online
 
  Information Updates/Reminders 
 ============================= 
