@@ -5,7 +5,7 @@ Daily task Progress:
 
 IJM-  Working on image uploading from admin to user interface environment.
 
-RZS- Working on image uploading from admin to user interface environment.
+RRS- Working on image uploading from admin to user interface environment.
 
 MSA-  Working on image uploading from admin to user interface environment.
 
