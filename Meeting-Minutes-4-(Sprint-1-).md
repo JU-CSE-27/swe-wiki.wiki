@@ -15,7 +15,7 @@ Actions
 
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Home page                 |             IJM                 | 05/01/2022 |
+| Login,registration page   |             IJM                 | 05/01/2022 |
 | Product Page ,View Product|             RRS                 | 05/01/2022 |
 | About Page                |             MSA                 | 05/01/2022 |
 | Shopping Cart page        |             MIM                 | 05/01/2022 |
