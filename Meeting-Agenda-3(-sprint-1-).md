@@ -16,7 +16,7 @@ General Items
 ============= 
 * Allocate every members (IJM,RJS,MSA,MIM,TTP ) to complete the followings.
    
-   1. **IJM**- Home page(UI).<br>
+   1. **IJM**- Login,registration page(UI).<br>
    2. **RJS**- Product page(UI)<br> 
    3. **MSA**- About page(UI)<br> 
    4. **MIM**- Shopping cart(UI)<br> 
