@@ -13,7 +13,7 @@ General Items
 ============= 
 * Allocate every members (IJM,RJS,MSA,MIM,TTP ) to complete the followings.
    
-   1. **IJM**- Make home page dynamic.<br>
+   1. **IJM**- Make login and registration page dynamic.<br>
    2. **RJS**- Make product page dynamic<br> 
    3. **MSA**- Make about page dynamic<br> 
    4. **MIM**- Make shopping cart page dynamic<br> 
