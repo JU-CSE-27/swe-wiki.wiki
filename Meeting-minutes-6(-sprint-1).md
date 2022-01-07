@@ -6,7 +6,7 @@
 Decisions
 =========
 
-*  About individual documentation and summary
+*  About individual documentation
 
 Actions
 =======
