@@ -14,8 +14,11 @@ Sprint-1 task Progress:
                * Unit Testing <br>
                * Documentation generating<br><br>
    2. **RJS**- <br>
-               * View products interface<br>
-               * admin to upload image in the project database<br><br>
+               * Interface Design
+                  > View products interface<br>
+               * Backend
+                  > admin to upload image in the project database<br>
+               * Documentation generating<br><br>
    3. **MSA**- <br>
                * Not completed because of special exams<br><br> 
    4. **MIM**- <br>
