@@ -2,40 +2,40 @@
 
 
 Sprint-1 task Progress:
-   1. **IJM**- * Interface Design
-                 > Home page
-                 > Login, Registration Page
+   1. **IJM**- * Interface Design <br>
+                 > Home page<br>
+                 > Login, Registration Page<br>
                  > Product Review Page<br>
-               * Backend
-                 > Login
-                 > Registration 
+               * Backend<br>
+                 > Login<br>
+                 > Registration <br>
                  > Product Review <br>
                * Unit Testing <br>
-               * Documentation generating<br>
-   2. **RJS**- * View products interface
-               * admin to upload image in the project database<br>
-   3. **MSA**- * Not completed because of special exams<br> 
-   4. **MIM**- * Interface Design
-                 > Shopping Cart 
-                 > View Product and sorting
-               * Backend
-                 > Product data rendering
-                 > Product data Sorting(two way-latest, price)
-               * Unit Testing
                * Documentation generating<br><br>
-   5. **TTP**- * Interface Design
-                 > Blog Page
-                 > Blog Details Page
-                 > Add Blog Page
-               * Backend
-                 > Blog
-               * Unit Testing
+   2. **RJS**- * View products interface<br>
+               * admin to upload image in the project database<br><br>
+   3. **MSA**- * Not completed because of special exams<br><br> 
+   4. **MIM**- * Interface Design<br>
+                 > Shopping Cart <br>
+                 > View Product and sorting<br>
+               * Backend<br>
+                 > Product data rendering<br>
+                 > Product data Sorting(two way-latest, price)<br>
+               * Unit Testing<br>
+               * Documentation generating<br><br>
+   5. **TTP**- * Interface Design<br>
+                 > Blog Page<br>
+                 > Blog Details Page<br>
+                 > Add Blog Page<br>
+               * Backend<br>
+                 > Blog<br>
+               * Unit Testing<br>
                * Documentation generating<br><br> 
-   6. **TH**-  * Interface Design
-                 > Contact Page
-               * Backend
-                 > Contact Page with mailing
-               * Unit Testing
+   6. **TH**-  * Interface Design<br>
+                 > Contact Page<br>
+               * Backend<br>
+                 > Contact Page with mailing<br>
+               * Unit Testing<br>
                * Documentation generating<br><br> 
 
 
