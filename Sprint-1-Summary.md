@@ -3,13 +3,13 @@
 
 Sprint-1 task Progress:
    1. **IJM**- * Interface Design <br>
-                 > Home page<br>
-                 > Login, Registration Page<br>
-                 > Product Review Page<br>
+                   > Home page<br>
+                   > Login, Registration Page<br>
+                   > Product Review Page<br>
                * Backend<br>
-                 > Login<br>
-                 > Registration <br>
-                 > Product Review <br>
+                   > Login<br>
+                   > Registration <br>
+                   > Product Review <br>
                * Unit Testing <br>
                * Documentation generating<br><br>
    2. **RJS**- * View products interface<br>
