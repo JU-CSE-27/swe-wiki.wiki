@@ -32,6 +32,7 @@ All of the team members please follow our Coding standard.
 6. Events create for shops [TH-completed in 8/Jan/2022 <br>
 7. User complain box [MSA-completed in 09/01/2022] <br>
 8. Publishing Blog [TTP-completed in 8/Jan/2022]<br>
+9. Searching product [TTP-incomplete, Have to complete in 14/Jan/2021] <br>
 
 
 
