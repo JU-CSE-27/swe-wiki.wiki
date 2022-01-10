@@ -22,7 +22,7 @@ All of the team members please follow our Coding standard.
 >>### **2.4 All Developed Features(Sprint-1 & Sprint-2)**
 1. Login [IJM-completed in 8/Jan/2022 <br>
 2. Recommendation Product [TH-incomplete, Have to complete in 14/Jan/2021] <br>
-3. Events create for shops.
+3. Events create for shops [TH-completed in 8/Jan/2022 <br>
 
 
 >>### **2.5 Test program**
