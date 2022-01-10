@@ -38,7 +38,7 @@ All of the team members please follow our Coding standard.
 8. Publishing Blog [TTP-completed in 8/Jan/2022]<br>
 9. Searching product [TTP-incomplete, Have to complete in 14/Jan/2021] <br>
 10. Product Sorting [MIM- completed within 09/01/2022] <br>
-11. Creating User Profile [MIM-incomplete, Have to complete in 14/Jan/2021]
+11. Creating User Profile [MIM-incomplete, Have to complete in 14/Jan/2021] <br> 
 12. Add Products [RRS-completed in 8/Jan/2022] <br>
 13.View Products [RRS-completed(needed some modification) in 8/Jan/2022] <br>
 14.Payment [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
@@ -51,6 +51,7 @@ Feature-6: Tested by unit testing [ done by TH]  <br>
 Feature-3: Tested by unit testing [ done by IJM]  <br>
 Feature-8: Tested by unit testing [ done by TTP] <br>
 Feature-10: Tested by unit testing [ done by MIM] <br>
+Feature-12: Tested by unit testing [ done by RRS] <br>
 
 
 
