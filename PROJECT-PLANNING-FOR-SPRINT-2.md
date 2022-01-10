@@ -8,23 +8,25 @@ We are going to create an Ecommerce web-based project using Django as well as HT
 
 The process of this project will be constructed by using the Agile Scrum model. 
 
->>### **2.1 Project Requirements**
-1. Recomendation Product Search Facilities.<br>
+>>### **2.1 Targeted Project Requirements For Sprint-2**
+1. Recomendation Product Facilities.<br>
 2. <br> 
 
->>### **2.2 Define Project Plan**
-1. Tazel Hossan (TH): Have to complete his task within Jan 15, 2022, <br>
+>>### **2.2 Define Project Plan For Sprint-2**
+1. Tazel Hossan (TH): Have to complete his task (Recommendation Product) within Jan 14, 2022. <br>
 2. 
 
 >>### **2.3 Coding Satndard**
 All of the team members please follow our Coding standard. 
 
->>### **2.4 All Developed Features**
+>>### **2.4 All Developed Features(Sprint-1 & Sprint-2)**
 1. Login [IJM-completed in 8/Jan/2022 <br>
-2. 
+2. Recommendation Product [TH-incomplete, Have to complete in 14/Jan/2021] <br>
+3. Events create for shops.
+
 
 >>### **2.5 Test program**
-Feature-1: Tested by unit testing [ done by IJM]  <br>   
+Feature-3: Tested by unit testing [ done by TH]  <br>   
 
 
 >## **3 Team**
