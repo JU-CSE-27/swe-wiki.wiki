@@ -10,11 +10,12 @@ The process of this project will be constructed by using the Agile Scrum model.
 
 >>### **2.1 Targeted Project Requirements For Sprint-2**
 1. Recomendation Product Facilities.<br>
-2. <br> 
+2. Shopping cart management. <be>
+3.  
 
 >>### **2.2 Define Project Plan For Sprint-2**
 1. Tazel Hossan (TH): Have to complete his task (Recommendation Product) within Jan 14, 2022. <br>
-2. 
+2. Manas Sarker Akash (MSA): Have to finish his respected task (Shopping Cart) within Jan 14, 2022. <br>
 
 >>### **2.3 Coding Satndard**
 All of the team members please follow our Coding standard. 
@@ -23,6 +24,7 @@ All of the team members please follow our Coding standard.
 1. Login [IJM-completed in 8/Jan/2022 <br>
 2. Recommendation Product [TH-incomplete, Have to complete in 14/Jan/2021] <br>
 3. Events create for shops [TH-completed in 8/Jan/2022 <br>
+4. User complain box [MSA-completed in 09/01/2022] <br>
 
 
 >>### **2.5 Test program**
@@ -32,7 +34,7 @@ Feature-3: Tested by unit testing [ done by TH]  <br>
 >## **3 Team**
 
 >>### **3.1 Team members' names**
-Tazel Hossan (TH), Munny (IJM),  <br> 
+Tazel Hossan (TH), Munny (IJM), Manas Sarker Akash (MSA),  <br> 
 
 >>### **3.2 Team member's roles**
 >>>#### **Project Manager**
