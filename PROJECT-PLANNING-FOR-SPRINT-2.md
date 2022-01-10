@@ -6,7 +6,7 @@ We are going to create an Ecommerce web-based project using Django as well as HT
 
 >## **2 Process Description**
 
-The process of this project will be constructed by using the waterfall model. 
+The process of this project will be constructed by using the Agile Scrum model. 
 
 >>### **2.1 Project Requirements**
 1. Recomendation Product Search Facilities.<br>
