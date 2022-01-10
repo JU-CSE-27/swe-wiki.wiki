@@ -1,0 +1,67 @@
+# **Project Plan For Sprint-2 -- Ecommerce**
+
+>## **1 Introduction**
+
+We are going to create an Ecommerce web-based project using Django as well as HTML, CSS, JS.  
+
+>## **2 Process Description**
+
+The process of this project will be constructed by using the waterfall model. 
+
+>>### **2.1 Project Requirements**
+1. Recomendation Product Search Facilities.<br>
+2. <br> 
+
+>>### **2.2 Define Project Plan**
+1. Tazel Hossan (TH): Have to complete his task within Jan 15, 2022, <br>
+2. 
+
+>>### **2.3 Coding Satndard**
+All of the team members please follow our Coding standard. 
+
+>>### **2.4 All Developed Features**
+1. Login [IJM-completed in 8/Jan/2022 <br>
+2. 
+
+>>### **2.5 Test program**
+Feature-1: Tested by unit testing [ done by IJM]  <br>   
+
+
+>## **3 Team**
+
+>>### **3.1 Team members' names**
+Tazel Hossan (TH), Munny (IJM),  <br> 
+
+>>### **3.2 Team member's roles**
+>>>#### **Project Manager**
+>>>>- Tazel Hossan 
+
+>>>#### **Documentation Lead All the members**
+>>>>- Create documentation of requirements. 
+>>>>- Edit and update existing documentation.
+>>>>- Work with the various team members to test and document new features.
+>>>>- Help keep related documentation standardized and version controlled. 
+
+>>>#### **Development Lead All the members**
+>>>>- Guide team development efforts towards successful project delivery.
+>>>>- Maintain high standards of software quality within the team by establishing good practices and habits.
+>>>>- Collaborate with other software developers, business analysts, and software architects to plan, design,
+>>>>- Assist in the collection and documentation of user's requirements, development of user stories, estimates, and work plans.
+>>>>- Design, develop, and unit test applications under established standards.
+
+
+>>### **3.3 Role assignment for team members**
+
+| Team member        | Roles              |
+| :----------------- | :----------------- |
+| TH                 | Project Manager    |
+| TH,                | Documentation Lead |
+| TH,                | Development Lead   |
+
+>## **4 Estimates**
+
+>>### **4.1 Effort hours**
+Each team member will spend 2 hours per day on this week's project. (2 hours/day x 1 week) = 14 hours for each team member. We have 6 team members, so a total of 48 hours will be expected to spend on the project.
+
+>>### **4.2 Lines of code**
+Based on the features of the program and coding language (in Django) we are using, a minimum of 80-100 lines of code would be expected to have in our final product. 
