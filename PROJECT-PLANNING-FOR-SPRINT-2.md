@@ -9,11 +9,12 @@ We are going to create an Ecommerce web-based project using Django as well as HT
 The process of this project will be constructed by using the Agile Scrum model. 
 
 >>### **2.1 Targeted Project Requirements For Sprint-2**
-1. Recomendation Product Facilities.<br>
+1. Recommendation Product Facilities.<br>
 2. Shopping cart management. <br>
 3. Product offer <br>
 4. Product search <br>
 5. Creating User Profile <br>
+6. Payment Method and Shipping Procedure <br>
 
 >>### **2.2 Define Project Plan For Sprint-2**
 1. Tazel Hossan (TH): Have to complete his task (Recommendation Product) within Jan 14, 2022. <br>
@@ -21,8 +22,9 @@ The process of this project will be constructed by using the Agile Scrum model.
 3. Israt Jahan Munny (IJM): Have to complete his task (Product offer) within Jan 14, 2022. <br>
 4. Tabia Tanzin Prama (TTP): Have to complete her task (Product search) within Jan 14, 2022. <br>
 5. Musfika Ikfat Munia(MIM): Has to complete her task (Creating User profile) within Jan 14, 2022. <br>
+6. Rubaiya Reza Sohana(RRS): Need to complete her task (Payment Method) within Jan 14,2022. <br>
 
->>### **2.3 Coding Satndard**
+>>### **2.3 Coding Standard**
 All of the team members please follow our Coding standard. 
 
 >>### **2.4 All Developed Features(Sprint-1 & Sprint-2)**
@@ -37,6 +39,10 @@ All of the team members please follow our Coding standard.
 9. Searching product [TTP-incomplete, Have to complete in 14/Jan/2021] <br>
 10. Product Sorting [MIM- completed within 09/01/2022] <br>
 11. Creating User Profile [MIM-incomplete, Have to complete in 14/Jan/2021]
+12. Add Products [RRS-completed in 8/Jan/2022] <br>
+13.View Products [RRS-completed(needed some modification) in 8/Jan/2022] <br>
+14.Payment [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
+15.Shipping [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
 
 
 
@@ -52,7 +58,7 @@ Feature-10: Tested by unit testing [ done by MIM] <br>
 >## **3 Team**
 
 >>### **3.1 Team members' names**
-Tazel Hossan (TH), Israt Jahan Munny (IJM), Manas Sarker Akash (MSA), Tabia Tanzin Prama (TTP), Musfika Ikfat Munia (MIM) <br> 
+Tazel Hossan (TH), Israt Jahan Munny (IJM), Manas Sarker Akash (MSA), Tabia Tanzin Prama (TTP), Musfika Ikfat Munia (MIM) <br> ,Rubaiya Reza Sohana (RRS) <br>
 
 >>### **3.2 Team member's roles**
 >>>#### **Project Manager**
@@ -77,8 +83,8 @@ Tazel Hossan (TH), Israt Jahan Munny (IJM), Manas Sarker Akash (MSA), Tabia Tanz
 | Team member        | Roles              |
 | :----------------- | :----------------- |
 | TH                 | Project Manager    |
-| TH,IJM,MSA,TTP,MIM        | Documentation Lead |
-| TH,IJM,MSA,TTP,MIM       | Development Lead   |
+| TH,IJM,MSA,TTP,MIM,RRS        | Documentation Lead |
+| TH,IJM,MSA,TTP,MIM,RRS       | Development Lead   |
 
 >## **4 Estimates**
 
