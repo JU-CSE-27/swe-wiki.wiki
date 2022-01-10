@@ -12,11 +12,13 @@ The process of this project will be constructed by using the Agile Scrum model.
 1. Recomendation Product Facilities.<br>
 2. Shopping cart management. <br>
 3. Product offer <br>
+4. Product search <br>
 
 >>### **2.2 Define Project Plan For Sprint-2**
 1. Tazel Hossan (TH): Have to complete his task (Recommendation Product) within Jan 14, 2022. <br>
 2. Manas Sarker Akash (MSA): Have to finish his respected task (Shopping Cart) within Jan 14, 2022. <br>
 3. Israt Jahan Munny (IJM): Have to complete his task (Product offer) within Jan 14, 2022. <br>
+4. Tabia Tanzin Prama (TTP): Have to complete her task (Product search) within Jan 14, 2022. <br>
 
 >>### **2.3 Coding Satndard**
 All of the team members please follow our Coding standard. 
@@ -29,17 +31,20 @@ All of the team members please follow our Coding standard.
 5. Recommendation Product [TH-incomplete, Have to complete in 14/Jan/2021] <br>
 6. Events create for shops [TH-completed in 8/Jan/2022 <br>
 7. User complain box [MSA-completed in 09/01/2022] <br>
+8. Publishing Blog [TTP-completed in 8/Jan/2022]<br>
+
 
 
 >>### **2.5 Test program**
 Feature-6: Tested by unit testing [ done by TH]  <br>   
 Feature-3: Tested by unit testing [ done by IJM]  <br>
+Feature-8: Tested by unit testing [ done by TTP] <br>
 
 
 >## **3 Team**
 
 >>### **3.1 Team members' names**
-Tazel Hossan (TH), Israt Jahan Munny (IJM), Manas Sarker Akash (MSA),  <br> 
+Tazel Hossan (TH), Israt Jahan Munny (IJM), Manas Sarker Akash (MSA), Tabia Tanzin Prama (TTP)  <br> 
 
 >>### **3.2 Team member's roles**
 >>>#### **Project Manager**
@@ -64,8 +69,8 @@ Tazel Hossan (TH), Israt Jahan Munny (IJM), Manas Sarker Akash (MSA),  <br>
 | Team member        | Roles              |
 | :----------------- | :----------------- |
 | TH                 | Project Manager    |
-| TH,IJM,MSA,        | Documentation Lead |
-| TH,IJM,MSA,        | Development Lead   |
+| TH,IJM,MSA,TTP        | Documentation Lead |
+| TH,IJM,MSA,TTP        | Development Lead   |
 
 >## **4 Estimates**
 
