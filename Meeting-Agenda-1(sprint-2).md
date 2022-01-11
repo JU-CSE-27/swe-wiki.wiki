@@ -3,7 +3,7 @@
 
  Information Updates/Reminders 
 ============================= 
-* Till 10:00 pm 11-01-2022, we are going to analysis our assigned feature implementation process.
+* Till 10:00 pm 11-01-2022, we are going to analysis our assigned features implementation process.
 
 
 Decisions Needed 
@@ -20,5 +20,5 @@ General Items
    2. **RJS**- Payment method implementation process analysis<br> 
    3. **MSA**- Shopping cart implementation process analysis<br> 
    4. **MIM**- User profile implementation process analysis<br> 
-   5. **TH**- Recomendation product implementation process analysis <be> 
+   5. **TH**- Recommendation product implementation process analysis <be> 
    6. **TTP**- Search product implementation process analysis<br> 
