@@ -3,7 +3,7 @@
 
  Information Updates/Reminders 
 ============================= 
-* Till 9:00 pm 11-01-2022, we are going to analysis our assigned feature implementation process.
+* Till 10:00 pm 11-01-2022, we are going to analysis our assigned feature implementation process.
 
 
 Decisions Needed 
