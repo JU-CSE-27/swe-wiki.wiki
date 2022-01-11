@@ -1,7 +1,7 @@
-# Scrum Summary
-#### Date/Location: 11-January-2022, Google Meet
-####Frequency: Daily
-####Meeting length: 20 minutes 
+# Scrum Summary<br>
+#### Date/Location: 11-January-2022, Google Meet<br>
+####Frequency: Daily<br>
+####Meeting length: 20 minutes <br>
 
 
 Daily task Progress:
