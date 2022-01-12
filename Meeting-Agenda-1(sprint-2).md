@@ -1,14 +1,14 @@
 # Meeting Agenda
-#### Date/Location: 11-January-2022,online(Google meet) 
+#### Date/Location: 11-January-2022, Online(Google meet) 
 
  Information Updates/Reminders 
 ============================= 
-* Till 10:00 pm 11-01-2022, we are going to analysis our assigned features implementation process.
+* Till 10:00 pm, 11-01-2022, we are going to analysis our assigned features implementation process.
 
 
 Decisions Needed 
 ================ 
-* Decision about "As a User what she/he will expect from our system"  
+* Decision about "As a user what she/he will expect from our system"  
 
 * Decision about "How to implement our assigned features". 
 
