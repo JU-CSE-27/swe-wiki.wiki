@@ -9,7 +9,7 @@ Daily task Progress:
    2. **RJS**- Analysis on payment method completed but found out dependencies on shopping cart and also doing analysis on add product<br>
    3. **MSA**- Analysis on shopping cart method is on going<br> 
    4. **MIM**- Analysis on creating user profile is on going, bugs on product sorting page are fixed and integrated with main project<br>
-   5. **TTP**- Analysis on searching product is complete<br> 
-   6. **TH**-  Analysis on new events and live chat  is complete<br>
+   5. **TTP**- Analysis on searching product is completed<br> 
+   6. **TH**-  Analysis on new events and live chat  is completed<br>
 
 
