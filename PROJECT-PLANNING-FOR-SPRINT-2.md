@@ -9,7 +9,7 @@ We are going to create an Ecommerce web-based project using Django as well as HT
 The process of this project will be constructed by using the Agile Scrum model. 
 
 >>### **2.1 Targeted Project Requirements For Sprint-2**
-1. Recommendation Product Facilities.<br>
+1. Adding new live events, shops, events download in pdf and text format, Livechat, Send mail Facilities.<br>
 2. Shopping cart management. <br>
 3. Product offer <br>
 4. Product search <br>
@@ -17,12 +17,12 @@ The process of this project will be constructed by using the Agile Scrum model.
 6. Payment Method and Shipping Procedure <br>
 
 >>### **2.2 Define Project Plan For Sprint-2**
-1. Tazel Hossan (TH): Have to complete his task (Recommendation Product) within Jan 14, 2022. <br>
+1. Tazel Hossan (TH): Have to complete his task (Adding new live events, shops, events download in pdf and text format and Livechat, Send mail Facilities.) within Jan 14, 2022. <br>
 2. Manas Sarker Akash (MSA): Have to finish his respected task (Shopping Cart) within Jan 14, 2022. <br>
 3. Israt Jahan Munny (IJM): Have to complete his task (Product offer) within Jan 14, 2022. <br>
 4. Tabia Tanzin Prama (TTP): Have to complete her task (Product search) within Jan 14, 2022. <br>
 5. Musfika Ikfat Munia(MIM): Has to complete her task (Creating User profile) within Jan 14, 2022. <br>
-6. Rubaiya Reza Sohana(RRS): Need to complete her task (Payment Method) within Jan 14,2022. <br>
+6. Rubaiya Reza Sohana(RRS): Need to complete her task (Payment Method) within Jan 14, 2022. <br>
 
 >>### **2.3 Coding Standard**
 All of the team members please follow our Coding standard. 
@@ -32,7 +32,7 @@ All of the team members please follow our Coding standard.
 2. Login [IJM-completed in 8/Jan/2022 <br>
 3. Product review [IJM-completed in 8/Jan/2022 <br>
 4. Product offer[IJM-incomplete, Have to complete in 14/Jan/2021] <br>
-5. Recommendation Product [TH-incomplete, Have to complete in 14/Jan/2021] <br>
+5. Adding new live events, shops, events download in pdf and text format and Livechat, Send mail Facilities. [TH-incomplete, Have to complete in 14/Jan/2021] <br>
 6. Events create for shops [TH-completed in 8/Jan/2022 <br>
 7. User complain box [MSA-completed in 09/01/2022] <br>
 8. Publishing Blog [TTP-completed in 8/Jan/2022]<br>
