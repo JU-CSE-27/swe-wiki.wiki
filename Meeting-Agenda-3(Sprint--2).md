@@ -8,7 +8,7 @@
 
 Decisions Needed 
 ================ 
-* Decision about "As a User what she/he will expect from our system"  
+* Decision about "We will finalize our respected tasks"  
 
 * Decision about "How to implement our assigned features". 
 
