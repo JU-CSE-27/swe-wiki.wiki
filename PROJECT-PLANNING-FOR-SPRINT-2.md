@@ -19,7 +19,7 @@ The process of this project will be constructed by using the Agile Scrum model.
 >>### **2.2 Define Project Plan For Sprint-2**
 1. Tazel Hossan (TH): Have to complete his task (Adding new live events, shops, events download in pdf and text format and Livechat, Send mail Facilities.) within Jan 14, 2022. <br>
 2. Manas Sarker Akash (MSA): Have to finish his respected task (Shopping Cart) within Jan 14, 2022. <br>
-3. Israt Jahan Munny (IJM): Have to complete his task (Product offer) within Jan 14, 2022. <br>
+3. Israt Jahan Munny (IJM): Have to complete her task (Product offer) within Jan 14, 2022. <br>
 4. Tabia Tanzin Prama (TTP): Have to complete her task (Product search) within Jan 14, 2022. <br>
 5. Musfika Ikfat Munia(MIM): Has to complete her task (Creating User profile) within Jan 14, 2022. <br>
 6. Rubaiya Reza Sohana(RRS): Need to complete her task (Payment Method) within Jan 14, 2022. <br>
