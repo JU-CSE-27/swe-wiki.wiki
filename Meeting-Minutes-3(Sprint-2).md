@@ -6,24 +6,25 @@
 Decisions
 =========
 
-* To implement the code as far we can and discuss with members if there is any problem.
-* If someone has any issue in joining the meeting they should send the message in Slack around 30 minutes ago of the meeting's scheduled time.
+* To implement the code as far we can and discuss with members if there is any problem
 
 Actions
 =======
-* We have studied what as a user he/she expects from our E-commerce site.
+* We figured out how to implement(coding) our features and have to push our developed code into github 
+* And also update the trello board according to the sprint planning
+
 
 
 
 
 |           Action                                            |     Allocated team member(s)    |  deadline  |
 |:------------------------------------------------------------|:-------------------------------:|:----------:|
-| Product offer code partially implementation                 |              IJM                | 13/01/2022 |
-| Payment method code partially implementation                |              RRS                | 13/01/2022 |
-| Shopping cart code partially implementation                 |              MSA                | 13/01/2022 |
-| User profile code partially implementation                  |              MIM                | 13/01/2022 |
-| Mail sending code partially implementation                  |              TH                 | 13/01/2022 |
-| Search, recommendation product code partially implementation|              TTP                | 13/01/2022 |
+| Product offer code implementation                 |              IJM                | 13/01/2022 |
+| Payment method code implementation                |              RRS                | 13/01/2022 |
+| Shopping cart code implementation                 |              MSA                | 13/01/2022 |
+| User profile code implementation                  |              MIM                | 13/01/2022 |
+| Events updating and live chatting implementation                  |              TH                 | 13/01/2022 |
+| Search, recommendation product code implementation|              TTP                | 13/01/2022 |
 
 
 
