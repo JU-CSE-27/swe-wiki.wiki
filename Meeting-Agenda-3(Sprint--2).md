@@ -14,10 +14,10 @@ Decisions Needed
 
 General Items 
 ============= 
-* Allocate every members (IJM,RJS,MSA,MIM,TTP ) to complete the followings.
+* Allocate every members (IJM,RRS,MSA,MIM,TTP ) to complete the followings.
    
    1. **IJM**- Product offer code finalize and push the code into github<br>
-   2. **RJS**- Payment method code completion and push the code into github<br> 
+   2. **RRS**- Payment method code completion and push the code into github<br> 
    3. **MSA**- Shopping cart code completion and push the code into github<br> 
    4. **MIM**- User profile code completion and push the code into github<br> 
    5. **TH**- HTML mail template code completion and push to github<be> 
