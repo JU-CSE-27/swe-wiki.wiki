@@ -8,17 +8,16 @@
 
 Decisions Needed 
 ================ 
-* Decision about "We will finalize our respected tasks"  
-
-* Decision about "How to implement our assigned features". 
+ 
+* Decision about "How to implement the code of our assigned features". 
 
 General Items 
 ============= 
 * Allocate every members (IJM,RRS,MSA,MIM,TTP ) to complete the followings.
    
-   1. **IJM**- Product offer code finalize and push the code into github<br>
-   2. **RRS**- Payment method code completion and push the code into github<br> 
-   3. **MSA**- Shopping cart code completion and push the code into github<br> 
-   4. **MIM**- User profile code completion and push the code into github<br> 
-   5. **TH**- HTML mail template code completion and push to github<be> 
-   6. **TTP**- Product search and recommendation code completion and push the code into github<br>
+   1. **IJM**- Product offer code completion and pushing into github <br>
+   2. **RRS**- Payment method code completion and pushing into github<br> 
+   3. **MSA**- Shopping cart code completion and pushing into github<br> 
+   4. **MIM**- User profile code  completion and pushing into github<br> 
+   5. **TH**- Events updating and live chatting facilities completion and pushing into github<be> 
+   6. **TTP**- Product search and recommendation code completion and pushing into github<br>
