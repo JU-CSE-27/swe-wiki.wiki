@@ -1,13 +1,13 @@
 # Scrum Summary<br>
 #### Date/Location: 12-January-2022, Google Meet<br>
 ####Frequency: Daily<br>
-####Meeting length: 50 minutes <br>
+####Meeting length: 15 minutes <br>
 
 
 Daily task Progress:
    1. **IJM**- Working on backend product offer method<br>
-   2. **RRS**- Working on backend payment method but found out dependencies on shopping cart and also doing analysis on add product. She has some issues with github which have been solved  <br>
+   2. **RRS**- Working on backend payment method and found a github push problem which has been solved later<br>
    3. **MSA**- Working on backend shopping cart method<br> 
-   4. **MIM**- Working on backend creating user profile is on going, bugs on product sorting page are fixed and integrated with main project<br>
+   4. **MIM**- Working on backend creating user profile is on going<br>
    5. **TTP**- Working on backend searching product and recommendation product<br> 
    6. **TH**-  Working on backend new events and live chat<br>
