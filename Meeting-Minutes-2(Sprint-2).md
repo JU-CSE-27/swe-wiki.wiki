@@ -23,7 +23,7 @@ Actions
 | Shopping cart implementation code push to github                 |              MSA                | 12/01/2022 |
 | User profile implementation code push to github                  |              MIM                | 12/01/2022 |
 | Mail sending implementation code push to github                  |             TH                  | 12/01/2022 |
-| Search, recommendation product implementation code push to github|              TTP                | 12/01/2022 |
+| Search product implementation code push to github|              TTP                | 12/01/2022 |
 
 
 
