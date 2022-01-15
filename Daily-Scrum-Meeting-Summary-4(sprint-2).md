@@ -5,7 +5,7 @@
 
 
 Daily task Progress:
-   1. **IJM**-Product offer feature is complete and pushed into github <br>
+   1. **IJM**-Product offer feature is completed and pushed into github <br>
    2. **RRS**- Because of covid she couldn't complete todays task<br>
    3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
    4. **MIM**- User profile feature is completed and pushed into github <br>
