@@ -1,4 +1,4 @@
-**Date/Location:** 13-Jan-2022 <br/>
+**Date/Location:** 14-Jan-2022 <br/>
 **Attendees:**  Munia(MIM), Tazel (TH), Sohana (RRS), Prema (TTP), Munny (IJM), Akash (MSA) <br/>
 **Start Time:** 10:30am<br/>
 **End Time:** 10:50am<br/>
@@ -16,7 +16,7 @@ Actions
 |           Action                               |     Allocated team member(s)    |  deadline  |
 |:-----------------------------------------------|:-------------------------------:|:----------:|
 | Product offer integration with the main branch  |             IJM                 | 14/01/2022 |
-| Payment method integration with the main branch |             RRS                 | 14/01/2022 |
+| Due to covid, can't complete her task |             RRS                 | 14/01/2022 |
 | Shopping cart integration with the main branch |             MSA                 | 14/01/2022 |
 | User profile integration with the main branch   |             MIM                 | 14/01/2022 |
 | Recomendproduct integration with the main branch|             TH                  | 14/01/2022 |
