@@ -1,9 +1,9 @@
 # Meeting Agenda
-#### Date/Location: 14-January-2022,online(Google meet) 
+#### Date/Location: 15-January-2022,online(Google meet) 
 
  Information Updates/Reminders 
 ============================= 
-* Till 9:00 pm 14-01-2022, We're going to finish individual codes and push this into github.
+* Till 9:00 pm 14-01-2022, We're going to integrate our individual codes and make TDD,CI and contribution reports". 
 
 
 Decisions Needed 
