@@ -39,6 +39,15 @@ Daily Task Progress:
 Impediments:<br>
 -----------
        1. Issues are found making CI reports, trying to fix within 3 February 2022
+## MSA 
+Daily Task Progress:
+------------
+       1. Project integration with Rubaiya Reza Sohana is 
+          completed, Individual contribution done.
+
+Impediments:<br>
+-----------
+       1. Issues are found making CI reports and TDD reports are trying to fix within 3 February 2022
 
 ## TTP  
 Daily Task Progress:
@@ -50,9 +59,5 @@ Impediments:<br>
 -----------
        1. Issues are found making CI reports, trying to fix within 3 February 2022
 
-Daily task Progress:
-  
-
-   3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
    
  
