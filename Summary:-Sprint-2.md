@@ -50,7 +50,7 @@ Please visit this site [Project Panning](https://pages.github.com/).
      7. Creating User Profile and modifying user data
      8. Payment Method and Shipping Procedure
      9. Individual documentation and Testing
-### _ Targeted Task and Completion Task for Sprint-1_
+### _Targeted Task and Completion Task for Sprint-1_
 
 |           Tasks |     Done/Has not Done    |   
 |:-----------------------------------------------|:-------------------------------:|
