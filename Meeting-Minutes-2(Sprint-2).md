@@ -18,7 +18,7 @@ Actions
 
 |           Action                                                 |     Allocated team member(s)    |  deadline  |
 |:-----------------------------------------------------------------|:-------------------------------:|:----------:|
-| Product offer implementation code push to github                 |             IJM                 | 12/01/2022 |
+| Starting product offer implementation                            |             IJM                 | 12/01/2022 |
 | Payment method implementation code push to github                |              RRS                | 12/01/2022 |
 | Shopping cart implementation code push to github                 |              MSA                | 12/01/2022 |
 | Starting User profile implementation                             |              MIM                | 12/01/2022 |
