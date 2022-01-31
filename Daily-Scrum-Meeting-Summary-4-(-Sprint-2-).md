@@ -45,10 +45,18 @@ Impediments:<br>
 -----------
        1. Some bugs found on sphinx documentation.
 
+## TTP  
+Daily Task Progress:
+------------
+       1. Product search feature is completed
+       2. Uploaded my code into the GitHub ecom_tabia branch.
+       3. Start Documentation of product search is done. 
 
+
+Impediments:<br>
+-----------
+       1. No impediments are found
 
 Daily task Progress:
 
    3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
-   5. **TTP**- Searching product feature is completed and pushed into github<br> 
-  
