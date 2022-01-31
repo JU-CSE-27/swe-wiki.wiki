@@ -53,11 +53,11 @@ Impediments:<br>
        1. Found some bugs to integrate the blogging app with the main project. 
 
 
-Daily task Progress:
-   
+## MSA
+Daily Task Progress:
+------------
+       1. Analysis on creating shopping cart started. Some problems with fetching data from DB.
 
-   3. **MSA**- Analysis on shopping cart method is on going<br> 
-  
-   
-
-
+Impediments:<br>
+-----------
+       1. Generated some errors while linking with Database, working on it.
