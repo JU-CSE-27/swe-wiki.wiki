@@ -12,6 +12,9 @@ Daily Task Progress:
 Impediments:<br>
 -----------
        1. No impediments are found
+
+
+
 ## IJM 
 Daily Task Progress:
 ------------
@@ -29,8 +32,18 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1. Because of covid she couldn't complete todays task
+       1. Because of covid she couldn't complete today's task
 
+## TH 
+Daily Task Progress:
+------------
+       1. Live chatting code completed.
+       2. Documentation of events code done.
+       3. Uploading my code into GitHub ecom_tazel branch.
+
+Impediments:<br>
+-----------
+       1. Some bugs found on sphinx documentation.
 
 
 
@@ -38,4 +51,4 @@ Daily task Progress:
 
    3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
    5. **TTP**- Searching product feature is completed and pushed into github<br> 
-   6. **TH**-  New events and live chat feature is completed and pushed into github <br>
+  
