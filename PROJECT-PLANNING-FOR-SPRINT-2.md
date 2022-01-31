@@ -41,8 +41,9 @@ All of the team members please follow our Coding standard.
 11. Creating User Profile [MIM-incomplete, Have to complete in 14/Jan/2021] <br> 
 12. Add Products [RRS-completed in 8/Jan/2022] <br>
 13. View Products [RRS-completed(needed some modification) in 8/Jan/2022] <br>
-14. Payment [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
-15. Shipping [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
+14. Shopping Cart [MSA-completed in 14/Jan/2022] <br>
+15. Payment [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
+16. Shipping [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
 
 
 
@@ -52,6 +53,7 @@ Feature-3: Tested by unit testing [ done by IJM]  <br>
 Feature-8: Tested by unit testing [ done by TTP] <br>
 Feature-10: Tested by unit testing [ done by MIM] <br>
 Feature-12: Tested by unit testing [ done by RRS] <br>
+Feature-14: Tested by unit testing [done by MSA] <br>
 
 
 
