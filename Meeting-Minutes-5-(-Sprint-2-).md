@@ -16,7 +16,7 @@ Actions
 |           Action                               |     Allocated team member(s)    |  deadline  |
 |:-----------------------------------------------|:-------------------------------:|:----------:|
 | Product offer integration with the main branch and making reports  |             IJM                 | 30/01/2022 |
-| Due to covid-19, can't complete her task |             RRS                 | 12/01/2022 |
+| Payment method integration with the main branch |             RRS                 | 30/01/2022 |
 | Shopping cart integration with the main branch |             MSA                 | 15/01/2022 |
 | User profile integration with the main branch and making reports   |             MIM                 | 30/01/2022 |
 | Recomendproduct integration with the main branch|             TH                  | 15/01/2022 |
