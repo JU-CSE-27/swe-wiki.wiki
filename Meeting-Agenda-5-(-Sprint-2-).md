@@ -21,5 +21,5 @@ General Items
    3. **MSA**- Shopping cart code marge into main project and pushing into github<br> 
    4. **MIM**-Code integration with others and start making TDD, CI and contribution 
       reports<br> 
-   5. **TH**- Events updating and live chatting facilities marge into main project and pushing into github<be> 
+   5. **TH**- Code integration with others and start making TDD, CI and contribution reports<be> 
    6. **TTP**- Product search code marge into main project and pushing into github<br>
