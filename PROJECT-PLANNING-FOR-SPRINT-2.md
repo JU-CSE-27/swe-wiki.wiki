@@ -13,8 +13,9 @@ The process of this project will be constructed by using the Agile Scrum model.
 2. Shopping cart management. <br>
 3. Product offer <br>
 4. Product search <br>
-5. Creating User Profile <br>
+5. Creating User Profile and modifying user data<br>
 6. Payment Method and Shipping Procedure <br>
+7. Individual documentation and Testing<br>
 
 >>### **2.2 Define Project Plan For Sprint-2**
 1. Tazel Hossan (TH): Have to complete his task (Adding new live events, shops, events download in pdf and text format and Livechat, Send mail Facilities.) within Jan 14, 2022. <br>
