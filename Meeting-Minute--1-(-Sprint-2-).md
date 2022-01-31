@@ -20,4 +20,4 @@ Actions
 | Shopping cart implementation process analysis  |             MSA                 | 11/01/2022 |
 | User profile implementation process analysis   |             MIM                 | 11/01/2022 |
 | New events create and Livechatting process analysis|             TH                  | 11/01/2022 |
-| Search product implementation process analysis |              TTP                | 11/01/2022 |
+| Product search implementation process analysis |              TTP                | 11/01/2022 |
