@@ -1,13 +1,13 @@
 # Scrum Summary<br>
 #### Date/Location: 12-January-2022, Google Meet<br>
-####Frequency: Daily<br>
-####Meeting length: 20 minutes <br>
+#### Frequency: Daily<br>
+#### Meeting length: 20 minutes <br>
 
 ## MIM  
 Daily Task Progress:
 ------------
        1. Analysis on creating user profile is completed and 
-          coding implementation is on going
+          coding implementation is ongoing
 
 Impediments:<br>
 -----------
