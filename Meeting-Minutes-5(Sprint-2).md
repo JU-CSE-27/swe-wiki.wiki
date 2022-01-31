@@ -6,7 +6,7 @@
 Decisions
 =========
 
-* Trying to integrate our assigned features into the main app.
+* Trying to integrate our assigned features into the main app and making reports(TDD, CI, Contribution)
 
 Actions
 =======
@@ -18,6 +18,6 @@ Actions
 | Product offer integration with the main branch  |             IJM                 | 15/01/2022 |
 | Due to covid-19, can't complete her task |             RRS                 | 12/01/2022 |
 | Shopping cart integration with the main branch |             MSA                 | 15/01/2022 |
-| User profile integration with the main branch   |             MIM                 | 15/01/2022 |
+| User profile integration with the main branch and making reports   |             MIM                 | 30/01/2022 |
 | Recomendproduct integration with the main branch|             TH                  | 15/01/2022 |
 | Search product integration with the main branch |              TTP                | 15/01/2022 |
