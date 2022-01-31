@@ -20,4 +20,4 @@ Actions
 | Shopping cart code implementation                 |              MSA                | 14/01/2022 |
 | Create documentation and final user profile code push into GitHub                |              MIM                | 14/01/2022 |
 | Live chatting code implementation documentation of events                  |              TH                 | 14/01/2022 |
-| Search, recommendation product code implementation|              TTP                | 14/01/2022 |
+| Search product code implementation and create documentation |              TTP                | 14/01/2022 |
