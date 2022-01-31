@@ -29,7 +29,7 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1.Bkash gateway integration issues by integration in main project because of missing shopping cart
+       1.Bkash gateway integration issues by integration in main project because of missing shopping cart and missing seller information
 
 ## MIM  
 Daily Task Progress:
