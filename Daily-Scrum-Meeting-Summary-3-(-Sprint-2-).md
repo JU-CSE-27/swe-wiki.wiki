@@ -33,7 +33,7 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1.Because of sickness couldn't push code in github
+       1.Due to sickness(migrain pain),code doesn't push into github.
 ## RRS  
 Daily Task Progress:
 -------------------
