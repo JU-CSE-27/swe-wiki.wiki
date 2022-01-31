@@ -53,7 +53,7 @@ Impediments:<br>
 -----------
        1. Faces some issues in creating search option icon
 
-## MIM  
+## MSA 
 Daily Task Progress:
 ------------
        1. Analysis on shopping cart is completed and 
@@ -61,7 +61,7 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1. No issues are found till now
+       1. Still some issues with database.
 
    
  
