@@ -24,7 +24,7 @@ Actions
 | Shopping cart code implementation                 |              MSA                | 13/01/2022 |
 | User profile code implementation and gitpush                 |              MIM                | 13/01/2022 |
 | Events updating and live chatting implementation                  |              TH                 | 13/01/2022 |
-| Search, recommendation product code implementation|              TTP                | 13/01/2022 |
+| Product search code implementation and gitpush |              TTP                | 13/01/2022 |
 
 
 
