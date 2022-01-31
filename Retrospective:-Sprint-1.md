@@ -2,7 +2,7 @@
 ## Team Members:
 1. Tazel hossan(TH)
 2. Israt Jahan Munny(IJM)
-3.
+3. Mushfika Ikfat Munia
 4.
 5.
 6.
@@ -40,21 +40,44 @@ Start Doing:
           3. Login Page
           4. Product review Page
        ii. Backend:
-          1. Registration
+          1. User registration
           2. Login and Logout
           3. Product review
-          *** Unit Testing(Product review)
-          *** Documentation generating
+       iii. Unit Testing(Product review)
+       iv.  Documentation generating
 
 Stop Doing:<br>
 -----------
-       1. Like and Unlike features in product review
+       1. Like and Unlike features in product review (error: couldn't show total like and unlike on comments)
          
 
 Continue Doing:<br>
 ---------------
        1. Product offer
        2. Like and Unlike features in product review
+## MIM  
+Start Doing:
+------------
+       i. Interface Design:
+          1. Shopping Cart
+          2. Product grid view
+       ii. Backend:
+          1. Shopping cart dynamic frontend
+          2. Viewing all products
+          3. Sorting products
+       iii. Unit Testing 
+       iv. Documentation generating
+
+Stop Doing:<br>
+-----------
+       1. Shopping cart
+          [error: value error in getting products]
+
+Continue Doing:<br>
+---------------
+       1. View User profile
+       2. Editing user profile data
+       3. User password changing
       
 
    2. **RJS**- <br>
