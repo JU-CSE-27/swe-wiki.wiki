@@ -7,7 +7,7 @@ Decisions
 =========
 
 * Analysis our assigned features implementation process and push code to github.
-* If someone has any issue in joining the meeting they should send the massage in Slack around 30 minutes ago of the meeting's scheduled time..
+* If someone has any issue in joining the meeting they should send the message in Slack around 30 minutes ago of the meeting's scheduled time..
 
 Actions
 =======
