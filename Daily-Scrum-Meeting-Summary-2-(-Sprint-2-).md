@@ -26,8 +26,9 @@ Impediments:<br>
 ## TH  
 Daily Task Progress:
 ------------
-       1. Creating new events is completed but live chatting facilities are not completed yet.
-       2. Events searching is in progress.
+       1. HTML mail template implementation process analysis and push to GitHub.
+       2. Creating new events is completed but live chatting facilities are not completed yet.
+       3. Events searching is in progress.
 
 Impediments:<br>
 -----------
