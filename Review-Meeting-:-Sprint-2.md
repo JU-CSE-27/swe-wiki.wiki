@@ -90,9 +90,10 @@
                       4. Implementation
                       5. Testing
                           i. Unit testing
-                          ii. TDD(Test Driven Development)
+                          
                       6. Deployment
           
           [Not Has Been Done]-Continuous Integration ( CI ) partially completed but failed in playtest phase in "Github Actions".
+                       1. TDD(Test Driven Development)
           
 
