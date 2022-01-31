@@ -42,11 +42,22 @@ Impediments:<br>
 -----------
        1. Found some issues in integrating SSLCommerge and dependency on shopping cart.
 
+## TTP  
+Daily Task Progress:
+------------
+       1. Analysis of the product search method is ongoing but not completed yet. Bugs on 
+          blog post adding page are fixed and integrated with the main project
+
+Impediments:<br>
+-----------
+       1. Found some bugs to integrate the blogging app with the main project. 
+
+
 Daily task Progress:
    1. **IJM**- Analysis on product offer method is completed<br>
 
    3. **MSA**- Analysis on shopping cart method is on going<br> 
-   5. **TTP**- Analysis on searching product is completed<br> 
+  
    
 
 
