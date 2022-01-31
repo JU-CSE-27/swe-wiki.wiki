@@ -31,7 +31,7 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1. Found some bugs in creating live chatting.
+       1. Found some bugs in creating live chatting and creating new events.
 
 Daily task Progress:
    1. **IJM**- Analysis on product offer method is completed<br>
