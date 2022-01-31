@@ -37,14 +37,15 @@ All of the team members please follow our Coding standard.
 6. Events create for shops [TH-completed in 8/Jan/2022 <br>
 7. User complain box [MSA-completed in 09/01/2022] <br>
 8. Publishing Blog [TTP-completed in 8/Jan/2022]<br>
-9. Searching product [TTP-incomplete, Have to complete in 14/Jan/2021] <br>
-10. Product Sorting [MIM- completed within 09/01/2022] <br>
-11. Creating User Profile [MIM-incomplete, Have to complete in 14/Jan/2021] <br> 
-12. Add Products [RRS-completed in 8/Jan/2022] <br>
-13. View Products [RRS-completed(needed some modification) in 8/Jan/2022] <br>
-14. Shopping Cart [MSA-completed in 14/Jan/2022] <br>
-15. Payment [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
-16. Shipping [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
+9. Adding Blog post by admin [TTP-completed in 8/Jan/2022]<br>
+10. Searching product [TTP-incomplete, Have to complete in 14/Jan/2021] <br>
+12. Product Sorting [MIM- completed within 09/01/2022] <br>
+13. Creating User Profile [MIM-incomplete, Have to complete in 14/Jan/2021] <br> 
+14. Add Products [RRS-completed in 8/Jan/2022] <br>
+15. View Products [RRS-completed(needed some modification) in 8/Jan/2022] <br>
+16. Shopping Cart [MSA-completed in 14/Jan/2022] <br>
+17. Payment [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
+18. Shipping [RRS-incomplete, need to complete  within 14/Jan/2022] <br>
 
 
 
