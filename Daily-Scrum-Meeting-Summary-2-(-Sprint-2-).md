@@ -13,7 +13,7 @@ Impediments:<br>
 -----------
        1. No issues are found till now
 
-## MIM  
+## IJM  
 Daily Task Progress:
 ------------
        1. Coding implementation of product offer is on going 
