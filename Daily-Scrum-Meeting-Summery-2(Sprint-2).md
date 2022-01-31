@@ -13,6 +13,16 @@ Impediments:<br>
 -----------
        1. No issues are found till now
 
+## MIM  
+Daily Task Progress:
+------------
+       1. Coding implementation of product offer is on going 
+          
+
+Impediments:<br>
+-----------
+       1. Redirecting in assigned template get error.
+
 
 
 Daily task Progress:
