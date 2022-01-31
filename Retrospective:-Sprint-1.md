@@ -3,7 +3,7 @@
 1. Tazel hossan(TH)
 2. Israt Jahan Munny(IJM)
 3. Mushfika Ikfat Munia
-4.
+4. Rubaiya Reza Sohana(RRS)
 5.
 6.
 
@@ -79,13 +79,32 @@ Continue Doing:<br>
        2. Editing user profile data
        3. User password changing
       
+## RRS 
+Start Doing:
+------------
+       i. Interface Design:
+          1. Product Viewing After adding products
+          2. Product viewing static
+       ii. Backend:
+          1. Adding products in by admin
+          2. Viewing all products in website
+          3.Adding products in by seller
+       iii. Unit Testing 
+       iv. Documentation generating
 
-   2. **RJS**- <br>
-               * Interface Design
-                  > View products interface<br>
-               * Backend
-                  > admin to upload image in the project database<br>
-               * Documentation generating<br><br>
+Stop Doing:<br>
+-----------
+       1. Unit Testing
+          [error: because of django testing models]
+       2.Viewing all products in product viewing page
+             [error: can't do dynamically in product viewing page]
+
+Continue Doing:<br>
+---------------
+       1. Viewing all products in product viewing page
+       2. Integration payment options in may ways(Paytm,Bkash,Cash on delivery,paypal)
+
+
    3. **MSA**- <br>
                * Not completed because of special exams<br><br> 
    4. **MIM**- <br>
