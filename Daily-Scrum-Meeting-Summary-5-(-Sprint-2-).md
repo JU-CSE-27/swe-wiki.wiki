@@ -15,12 +15,12 @@ Impediments:<br>
 ## IJM 
 Daily Task Progress:
 ------------
-       1. Product offer feature and documentation are completed and 
-         codes pushed into github
+       1. Project integration with Musfika Ikfat Munia and Tabia Tanzin Prema is 
+          completed, Individual contribution and TDD reports are done
 
 Impediments:<br>
 -----------
-       1. No issues are found
+       1.Issues are found making CI reports, trying to fix within 3 February,2022
 
 
 
