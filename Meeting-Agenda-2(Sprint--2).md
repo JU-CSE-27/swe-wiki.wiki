@@ -19,7 +19,7 @@ General Items
 * Allocate every members (IJM,RJS,MSA,MIM,TTP ) to complete the followings.
    
    1. **IJM**- Starting product offer implementation <br>
-   2. **RJS**- Payment method implementation process analysis and push the code into github<br> 
+   2. **RRS**- Payment method implementation process analysis and push the code into github<br> 
    3. **MSA**- Shopping cart implementation process analysis and push the code into github<br> 
    4. **MIM**- User profile implementation process analysis and starting user profile implementation<br> 
    5. **TH**- HTML mail template implementation process analysis and push to github<be> 
