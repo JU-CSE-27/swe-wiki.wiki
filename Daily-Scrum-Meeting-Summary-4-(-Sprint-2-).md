@@ -57,6 +57,11 @@ Impediments:<br>
 -----------
        1. No impediments are found
 
-Daily task Progress:
+## MSA
+Daily Task Progress:
+------------
+       1. Shopping Cart feature and documentation are completed and codes are pushed into github
 
-   3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
+Impediments:<br>
+-----------
+       1. No impediments are found
