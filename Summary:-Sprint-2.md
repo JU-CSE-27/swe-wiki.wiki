@@ -6,7 +6,7 @@ We are going to create an Ecommerce web-based project using ```Django Framework`
 
 #### `Model:` _Agile Scrum model_<br>
 #### `Tools:` _VS code, Github, Trello, Slack, Toggl, Netlify_<br>
-Please visit this site [Project Panning](https://pages.github.com/).
+Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/wiki/PROJECT-PLANNING-FOR-SPRINT-2).
 
 ### _Product Backlogs_
 ----------------------------------------------------------------------------------------------------
