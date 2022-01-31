@@ -22,12 +22,20 @@ Impediments:<br>
 -----------
        1. No issues are found
 
+## IJM 
+Daily Task Progress:
+------------
+       1. Initially cash on delivery completed and error in bkash payment method.
+
+Impediments:<br>
+-----------
+       1. Because of covid she couldn't complete todays task
+
 
 
 
 Daily task Progress:
-  
-   2. **RRS**- Because of covid she couldn't complete todays task<br>
+
    3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
    5. **TTP**- Searching product feature is completed and pushed into github<br> 
    6. **TH**-  New events and live chat feature is completed and pushed into github <br>
