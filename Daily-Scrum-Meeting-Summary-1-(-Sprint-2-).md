@@ -24,7 +24,14 @@ Impediments:<br>
        1. Didn't found any issue. 
 
 
+## TH  
+Daily Task Progress:
+------------
+       1. Analysis on creating live chat facilities and new events creating but not completed yet.
 
+Impediments:<br>
+-----------
+       1. Found some bugs in creating live chatting.
 
 Daily task Progress:
    1. **IJM**- Analysis on product offer method is completed<br>
