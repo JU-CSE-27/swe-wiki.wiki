@@ -54,7 +54,7 @@ Impediments:<br>
 
 
 Daily task Progress:
-   1. **IJM**- Analysis on product offer method is completed<br>
+   
 
    3. **MSA**- Analysis on shopping cart method is on going<br> 
   
