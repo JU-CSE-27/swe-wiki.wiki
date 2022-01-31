@@ -18,6 +18,7 @@ Actions
 | Product offer integration with the main branch  |             IJM                 | 14/01/2022 |
 | Due to covid, can't complete her task |             RRS                 | 14/01/2022 |
 | Shopping cart integration with the main branch |             MSA                 | 14/01/2022 |
-| User profile integration with the main branch   |             MIM                 | 14/01/2022 |
+| Creating documentation and Final user profile 
+code push into github                             |             MIM                 | 14/01/2022 |
 | Recomendproduct integration with the main branch|             TH                  | 14/01/2022 |
 | Search product integration with the main branch |              TTP                | 14/01/2022 |
