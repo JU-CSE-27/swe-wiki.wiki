@@ -20,4 +20,4 @@ Actions
 | Shopping cart integration with the main branch |             MSA                 | 30/01/2022 |
 | User profile integration with the main branch and making reports   |             MIM                 | 30/01/2022 |
 | Events and Livechatting integration with the main branch|             TH                  | 30/01/2022 |
-| Search product integration with the main branch |              TTP                | 30/01/2022 |
+| Search product integration with the main branch and making reports |              TTP                | 30/01/2022 |
