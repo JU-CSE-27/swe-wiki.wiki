@@ -40,10 +40,19 @@ Impediments:<br>
 -----------
        1. Issues are found making CI reports, trying to fix within 3 February 2022
 
+## TTP  
+Daily Task Progress:
+------------
+       1. Project integration with Israt jahan Munny and  Musfika Munia is 
+          completed, Individual contribution and TDD reports are done
+
+Impediments:<br>
+-----------
+       1. Issues are found making CI reports, trying to fix within 3 February 2022
 
 Daily task Progress:
   
 
    3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
-   5. **TTP**- Searching product feature is completed and pushed into github<br> 
+   
  
