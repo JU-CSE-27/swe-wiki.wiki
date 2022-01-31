@@ -6,7 +6,7 @@
 ## MIM  
 Daily Task Progress:
 ------------
-       i. Analysis on creating user profile is on going but not completed yet. bugs on 
+       1. Analysis on creating user profile is on going but not completed yet. bugs on 
           product sorting page are fixed and integrated with main project
 
 Impediments:<br>
