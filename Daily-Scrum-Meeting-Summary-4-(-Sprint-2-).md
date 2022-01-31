@@ -25,7 +25,7 @@ Impediments:<br>
 -----------
        1. No issues are found
 
-## IJM 
+## RRS 
 Daily Task Progress:
 ------------
        1. Initially cash on delivery completed and error in bkash payment method.
