@@ -47,6 +47,6 @@ Daily task Progress:
 
    3. **MSA**- Analysis on shopping cart method is on going<br> 
    5. **TTP**- Analysis on searching product is completed<br> 
-   6. **TH**-  Analysis on new events and live chat  is completed<br>
+   
 
 
