@@ -33,9 +33,18 @@ Impediments:<br>
 -----------
        1. Found some bugs in creating live chatting and creating new events.
 
+## RRS  
+Daily Task Progress:
+------------
+       1. Analysis on payment method not completed.
+
+Impediments:<br>
+-----------
+       1. Found some issues in integrating SSLCommerge and dependency on shopping cart.
+
 Daily task Progress:
    1. **IJM**- Analysis on product offer method is completed<br>
-   2. **RJS**- Analysis on payment method completed but found out dependencies on shopping cart and also doing analysis on add product<br>
+
    3. **MSA**- Analysis on shopping cart method is on going<br> 
    5. **TTP**- Analysis on searching product is completed<br> 
    6. **TH**-  Analysis on new events and live chat  is completed<br>
