@@ -3,6 +3,17 @@
 ####Frequency: Daily<br>
 ####Meeting length: 20 minutes <br>
 
+## MIM  
+Daily Task Progress:
+------------
+       1. Analysis on creating user profile is completed and 
+          coding implementation is on going
+
+Impediments:<br>
+-----------
+       1. No issues are found till now
+
+
 
 Daily task Progress:
    1. **IJM**- Working on backend product offer method<br>
