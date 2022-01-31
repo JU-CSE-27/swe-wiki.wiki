@@ -1,7 +1,7 @@
 # Retrospective: Sprint-1 
 ## Team Members:
 1. Tazel hossan(TH)
-2.
+2. Israt Jahan Munny(IJM)
 3.
 4.
 5.
@@ -31,18 +31,32 @@ Continue Doing:<br>
        3. Live Chating Features.
    
 
+## IJM   
+Start Doing:
+------------
+       i. Interface Design:
+          1. Home Page
+          2. Registration Page
+          3. Login Page
+          4. Product review Page
+       ii. Backend:
+          1. Registration
+          2. Login and Logout
+          3. Product review
+          *** Unit Testing(Product review)
+          *** Documentation generating
 
-1. **IJM**- <br>
-               * Interface Design <br>
-                   > Home page<br>
-                   > Login, Registration Page<br>
-                   > Product Review Page<br>
-               * Backend<br>
-                   > Login<br>
-                   > Registration <br>
-                   > Product Review <br>
-               * Unit Testing <br>
-               * Documentation generating<br><br>
+Stop Doing:<br>
+-----------
+       1. Like and Unlike features in product review
+         
+
+Continue Doing:<br>
+---------------
+       1. Product offer
+       2. Like and Unlike features in product review
+      
+
    2. **RJS**- <br>
                * Interface Design
                   > View products interface<br>
