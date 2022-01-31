@@ -2,6 +2,17 @@
 #### Date/Location: 13-January-2022, Google Meet<br>
 ####Frequency: Daily<br>
 ####Meeting length: 25 minutes <br>
+## MIM  
+Daily Task Progress:
+------------
+       1. User profile feature is completed(without password changing) 
+
+Impediments:<br>
+-----------
+       1. Couldn't pushed into github from git bash because some problem arise about 
+          connecting branch to remote folder(because of some unexpected reference)
+
+
 
 
 Daily task Progress:
