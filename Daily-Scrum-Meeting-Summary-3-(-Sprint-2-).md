@@ -28,18 +28,17 @@ Impediments:<br>
 ## IJM  
 Daily Task Progress:
 ------------
-       1.Fix bug in product offer and complete it.
+       1. Because of covid she couldn't complete todays task and woking cash on delivery and bkash payment method
 
 Impediments:<br>
 -----------
-       1.Due to sickness(maigrain pain), code doesn't push into github.
+       1.Because of covid she couldn't complete todays task.
 
 
 
 
 Daily task Progress:
    
-   2. **RRS**- Because of covid she couldn't complete todays task<br>
    3. **MSA**- Shopping cart feature is completed(coding) and pushed into github <br> 
    5. **TTP**- Searching product feature is partially completed(coding)<br> 
    
