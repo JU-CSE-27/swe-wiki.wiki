@@ -2,6 +2,19 @@
 #### Date/Location: 13-January-2022, Google Meet<br>
 ####Frequency: Daily<br>
 ####Meeting length: 25 minutes <br>
+
+## TH  
+Daily Task Progress:
+------------
+       1. Events updating completed.
+       2. Live chatting facilities implementation is going on.
+       3. Events updating code push into Github ecom-tazel branch. 
+
+Impediments:<br>
+-----------
+       1. Dynamically data passing of contact fields into the Admin panel does not work.
+       2. Live chat feature coding hasn't been pushed into GitHub yet.
+
 ## MIM  
 Daily Task Progress:
 ------------
@@ -29,4 +42,4 @@ Daily task Progress:
    2. **RRS**- Because of covid she couldn't complete todays task<br>
    3. **MSA**- Shopping cart feature is completed(coding) and pushed into github <br> 
    5. **TTP**- Searching product feature is partially completed(coding)<br> 
-   6. **TH**-  New events and live chat feature is completed(coding) but haven't been pushed into github yet<br>
+   
