@@ -20,4 +20,4 @@ General Items
    3. **MSA**- Shopping cart code completion and pushing into github<br> 
    4. **MIM**- User profile code  completion and pushing into github<br> 
    5. **TH**- Events updating and live chatting facilities completion and pushing into github<be> 
-   6. **TTP**- Product search code completion and pushing into github<br>
+   6. **TTP**- Product search code completion and pushing into github <br>
