@@ -12,26 +12,28 @@ Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/w
 ----------------------------------------------------------------------------------------------------
      1. Create Account (Database)
      2. Login Account (Database)
-     3. View Products(Database)
-     4. Products Sorting.(Database)
-     5. Complain Box
-     6. Product Review(Database)
-     7. Blogging(Database)
-     8. Events Creating
-     9. Live Chatting.
-     10. Shops, events downloaded in pdf and text format
-     11. Sending mail Facilities.
-     12. Shopping cart management.
-     13. Product offer(Database)
-     14. Product search(Database)
-     15. Creating User Profile and modifying user data
-     16. Payment Method and Shipping Procedure
-     17. Individual documentation and Testing
+     3. Add Products (Database)
+     4. View Products(Database)
+     5. Products Sorting.(Database)
+     6. Complain Box
+     7. Product Review(Database)
+     8. Blogging(Database)
+     9. Events Creating
+     10. Live Chatting.
+     11. Shops, events downloaded in pdf and text format
+     12. Sending mail Facilities.
+     13. Shopping cart management.
+     14. Product offer(Database)
+     15. Product search(Database)
+     16. Creating User Profile and modifying user data
+     17. Payment Method and Shipping Procedure
+     18. Individual documentation and Testing
           
 ### _Sprint-1: Backlogs_   
 ------------------------------------------------------------------------------------------------------------------
      1. Create Account (Database)
      2. Login Account (Database)
+     3. Add Products (Database)
      3. View Products(Database)
      4. Products Sorting.(Database)
      5. Complain Box
@@ -56,6 +58,7 @@ Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/w
 |:-----------------------------------------------|:-------------------------------:|
 |Create Account (Database)                       |             Done                | 
 | Login Account (Database) |             Done                 | 
+| Add Products(Database)  |             Done                 | 
 | View Products(Database)  |             Done                 | 
 | Complain Box   |             Done                 | 
 | Product Review(Database)|         Done                 | 
@@ -68,7 +71,7 @@ Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/w
 |           Tasks|     Done/Has not Done    | 
 |:-----------------------------------------------|:-------------------------------:|
 | Product offer  |             Done                 | 
-| Payment method |             Done| 
+| Payment method |             Done(2 way)| 
 | Shopping cart  |             Done                 | 
 | User profile    |             Done                 | 
 | Live Chatting |             Done                  | 
