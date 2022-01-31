@@ -22,12 +22,21 @@ Impediments:<br>
 -----------
        1.Issues are found making CI reports, trying to fix within 3 February,2022
 
+## RRS 
+Daily Task Progress:
+------------
+       1. Payment method done by one way there are error in Bkash gateway and some issues in paytm gateway also integration 
+
+Impediments:<br>
+-----------
+       1.Bkash gateway integration issues by integration in main project because of missing shopping cart
+
 
 
 
 Daily task Progress:
   
-   2. **RRS**- Because of covid she couldn't complete todays task<br>
+
    3. **MSA**- Shopping cart feature is completed and pushed into github <br> 
    5. **TTP**- Searching product feature is completed and pushed into github<br> 
    6. **TH**-  New events and live chat feature is completed and pushed into github <br>
