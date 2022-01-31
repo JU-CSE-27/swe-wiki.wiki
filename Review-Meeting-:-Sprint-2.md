@@ -1,15 +1,14 @@
-**Date/Location:** 31-Jan-2022 <br/>
 **Attendees:**  Munia(MIM), Tazel Hossan (TH), Sohana (RRS), Prema (TTP), Munny (IJM), Akash (MSA) <br/>
+**Date/Location:** 31-Jan-2022 <br/>
 **Start Time:** 10:30pm<br/>
 **End Time:** 10:50pm<br/>
 
 # Decisions About Overall Sprint Cycles:
-`The Product Owner: [MIM, TH, RRS, TTP, IJM, MSA]`<br>
 `Development Team: [MIM, TH, RRS, TTP, IJM, MSA]`<br>
 
 ### _Discussing the ‘done’ and ‘what has not been done’ items of the Product Backlog._
 
-### _Explanation: what went well during a Sprint, what obstacles faced, and resolved those problems_
+### _Showing: what went well during a Sprint, what obstacles faced, and resolved those problems_
 ----------------------------------------------------------------------------------------------------
        TH:
           [Well Done]-New events feature and live event chatting is completely done in the following SDLC phase-
