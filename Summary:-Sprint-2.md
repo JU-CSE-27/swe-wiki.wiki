@@ -80,7 +80,7 @@ Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/w
 |           Action                               |     Unit Test                   |  TDD       | CI |
 |:-----------------------------------------------|:-------------------------------:|:----------:|:----------:|
 | Product offer   |             Done| Done | N/A|
-| Payment method |             Done                 | N/A |N/A|
+| Payment method |             Done                 | Done |N/A|
 | Shopping cart   |             Done| Done |N/A|
 | User profile   |             Done| Done |N/A|
 | New events create and Livechatting |             Done| Done |N/A|
