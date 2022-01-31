@@ -23,6 +23,15 @@ Impediments:<br>
 -----------
        1. Redirecting in assigned template get error.
 
+## TH  
+Daily Task Progress:
+------------
+       1. Creating new events is completed but live chatting facilities are not completed yet.
+       2. Events searching is in progress.
+
+Impediments:<br>
+-----------
+       1. Bugs on creating live chatting.
 
 
 Daily task Progress:
