@@ -92,3 +92,22 @@ Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/w
 | Product Review|         Done                 |Done |N/A|
 | Blogging |             Done                |Done|N/A|
 | Events Creating |             Done                |Done|N/A|
+
+
+### Documentation using Sphinx
+
+|           Tasks |     Done/Has not Done    |   
+|:-----------------------------------------------|:-------------------------------:|
+|Create Account                        |             Done                | 
+| Login Account |             Done                 | 
+| View Products  |             Done                 | 
+| Complain Box   |             Done                 | 
+| Product Review|         Done                 | 
+| Blogging |             Done                |
+| Events Creating |             Done                |
+| Product offer  |             Done                 | 
+| Payment method |             Done| 
+| Shopping cart  |             Done                 | 
+| User profile    |             Done                 | 
+| Live Chatting |             Done                  | 
+| Product search  |              Done| 
