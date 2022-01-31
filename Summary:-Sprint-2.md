@@ -102,7 +102,8 @@ Please visit this site [Project Panning](https://github.com/JU-CSE-27/swe-wiki/w
 |           Tasks |     Done/Has not Done    |   
 |:-----------------------------------------------|:-------------------------------:|
 |Create Account                        |             Done                | 
-| Login Account |             Done                 | 
+| Login Account |             Done                 |
+| Add Products  |             Done                 |  
 | View Products  |             Done                 | 
 | Complain Box   |             Done                 | 
 | Product Review|         Done                 | 
