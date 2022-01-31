@@ -21,6 +21,6 @@ General Items
    1. **IJM**- Product offer implementation process analysis and push the code into github<br>
    2. **RJS**- Payment method implementation process analysis and push the code into github<br> 
    3. **MSA**- Shopping cart implementation process analysis and push the code into github<br> 
-   4. **MIM**- User profile implementation process analysis and push the code into github<br> 
+   4. **MIM**- User profile implementation process analysis and starting implementation github<br> 
    5. **TH**- HTML mail template implementation process analysis and push to github<be> 
    6. **TTP**- Product search and recommendation system implementation process analysis and push the code into github<br>
