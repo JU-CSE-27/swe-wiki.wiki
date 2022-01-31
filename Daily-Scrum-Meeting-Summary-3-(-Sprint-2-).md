@@ -29,7 +29,7 @@ Impediments:<br>
 ## IJM  
 Daily Task Progress:
 -------------------
-       1. Fixed bug in in product offer and completed it.
+       1. Fixed bug in product offer and completed it.
 
 Impediments:<br>
 -----------
