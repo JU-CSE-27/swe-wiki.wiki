@@ -18,6 +18,6 @@ General Items
    1. **IJM**- Product offer code marge into main project and pushing into github <br>
    2. **RRS**- Payment method code marge into main project and pushing into github<br> 
    3. **MSA**- Shopping cart code marge into main project and pushing into github<br> 
-   4. **MIM**- User profile code  marge into main project and pushing into github<br> 
+   4. **MIM**-Creating documentation and Final User profile code pushing into github<br> 
    5. **TH**- Events updating and live chatting facilities marge into main project and pushing into github<be> 
    6. **TTP**- Product search code marge into main project and pushing into github<br>
