@@ -51,7 +51,7 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1. No issues are found till now
+       1. Faces some issues in creating search option icon
 
 Daily task Progress:
  
