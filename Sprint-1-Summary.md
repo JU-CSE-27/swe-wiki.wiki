@@ -1,8 +1,38 @@
-# Sprint-1 Summary
+# Retrospective: Sprint-1 
+## Team Members:
+1. Tazel hossan(TH)
+2.
+3.
+4.
+5.
+6.
+
+## TH   
+Start Doing:
+------------
+       i. Interface Design:
+          1. Contact Page
+       ii. Backend:
+          1. Contact info storing to admin panel
+          2. Contact Page with mailing
+          3. Events Creating for new shop
+          4. Unit Testing
+          5. Documentation generating
+
+Stop Doing:<br>
+-----------
+       1. Searching Events.
+          [error: mismatching name ordering]
+
+Continue Doing:<br>
+---------------
+       1. Events Searching.
+       2. Events Ordering.
+       3. Live Chating Features.
+   
 
 
-Sprint-1 task Progress:
-   1. **IJM**- <br>
+1. **IJM**- <br>
                * Interface Design <br>
                    > Home page<br>
                    > Login, Registration Page<br>
@@ -40,11 +70,6 @@ Sprint-1 task Progress:
                * Unit Testing<br>
                * Documentation generating<br><br> 
    6. **TH**- <br>
-               * Interface Design<br>
-                 > Contact Page<br>
-               * Backend<br>
-                 > Contact Page with mailing<br>
-               * Unit Testing<br>
-               * Documentation generating<br><br> 
+               
 
 
