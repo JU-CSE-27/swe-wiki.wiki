@@ -4,7 +4,7 @@
 2. Israt Jahan Munny(IJM)
 3. Mushfika Ikfat Munia
 4. Rubaiya Reza Sohana(RRS)
-5.
+5. Manas Sarker Akash(MSA)
 6.
 
 ## TH   
@@ -106,8 +106,30 @@ Continue Doing:<br>
        3. Unit testing
 
 
-   3. **MSA**- <br>
-               * Not completed because of special exams<br><br> 
+   3. **MSA**- 
+          Start Doing:
+          ------------
+              i.      1. Interface Design:
+                      2. The box where users can write their complain.
+                      3. Additional changes.
+              ii. Backend:
+                      1. Take the message and store it to database.
+              iii. Unit Testing 
+              iv. Documentation generating
+
+          Stop Doing:<br>
+          -----------
+               1. Design part
+               2. Documentation
+             
+
+           Continue Doing:<br>
+           ---------------
+                1. Unit testing
+           Note:<br>
+           -----
+       * Some features was completed because of special exams<br>
+                
    4. **MIM**- <br>
                * Interface Design<br>
                  > Shopping Cart <br>
