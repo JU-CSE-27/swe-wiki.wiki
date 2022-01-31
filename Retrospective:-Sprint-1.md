@@ -131,25 +131,30 @@ Note:<br>
 -----
        * Some features was completed because of special exams<br>
                 
-   4. **MIM**- <br>
-               * Interface Design<br>
-                 > Shopping Cart <br>
-                 > View Product and sorting<br>
-               * Backend<br>
-                 > Product data rendering<br>
-                 > Product data Sorting(two way-latest, price)<br>
-               * Unit Testing<br>
-               * Documentation generating<br><br>
-   5. **TTP**- <br>
-               * Interface Design<br>
-                 > Blog Page<br>
-                 > Blog Details Page<br>
-                 > Add Blog Page<br>
-               * Backend<br>
-                 > Blog<br>
-               * Unit Testing<br>
-               * Documentation generating<br><br> 
-   6. **TH**- <br>
-               
+## TTP   
+Start Doing:
+------------
+       i. Interface Design:
+          1. Blog Page
+          2. Blog details  Page
+          3. Add Blog post Page
+          4. Blog comment 
+         
+       ii. Backend:
+          1. Blog Publish 
+          2. Dynamic Blog details 
+          
+       iii. Unit Testing(blogging)
+       iv.  Documentation generating
 
+Stop Doing:<br>
+-----------
+       1. Add blog post by user features in blogging (error: couldn't add blog image from user interface)
+         
 
+Continue Doing:<br>
+---------------
+       1. Blog search
+       2. Dynamic blog details
+
+   
