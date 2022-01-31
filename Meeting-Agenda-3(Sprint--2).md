@@ -15,7 +15,7 @@ General Items
 ============= 
 * Allocate every members (IJM,RRS,MSA,MIM,TTP ) to complete the followings.
    
-   1. **IJM**- Product offer code completion and pushing into github <br>
+   1. **IJM**- Solve bug in code, product offer code completion and pushing into github <br>
    2. **RRS**- Payment method code completion and pushing into github<br> 
    3. **MSA**- Shopping cart code completion and pushing into github<br> 
    4. **MIM**- User profile code  completion and pushing into github<br> 
