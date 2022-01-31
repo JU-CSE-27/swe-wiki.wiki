@@ -14,6 +14,15 @@ Impediments:<br>
        1. Found some bugs(system was not redirecting proper html template during 
           sorting) but it is solved later
 
+## IJM  
+Daily Task Progress:
+------------
+       i. Analysis on product offer method is completed
+
+Impediments:<br>
+-----------
+       1. Didn't found any issue. 
+
 
 
 
