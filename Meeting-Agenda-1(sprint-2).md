@@ -20,5 +20,5 @@ General Items
    2. **RJS**- Payment method implementation process analysis<br> 
    3. **MSA**- Shopping cart implementation process analysis<br> 
    4. **MIM**- User profile implementation process analysis<br> 
-   5. **TH**- Recommendation product implementation process analysis <be> 
+   5. **TH**- Recommendation product implementation process analysis <br> 
    6. **TTP**- Product search implementation process analysis<br> 
