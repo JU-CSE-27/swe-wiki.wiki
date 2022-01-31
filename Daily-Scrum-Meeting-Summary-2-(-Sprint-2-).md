@@ -53,9 +53,16 @@ Impediments:<br>
 -----------
        1. Faces some issues in creating search option icon
 
-Daily task Progress:
- 
-   3. **MSA**- Working on backend shopping cart method<br> 
+## MIM  
+Daily Task Progress:
+------------
+       1. Analysis on shopping cart is completed and 
+          coding implementation is ongoing
+
+Impediments:<br>
+-----------
+       1. No issues are found till now
+
    
  
    
