@@ -43,10 +43,19 @@ Impediments:<br>
 -----------
        1. Faced some issues in pushing code to github
 
+## TTP  
+Daily Task Progress:
+------------
+       1. Analysis on creating product search is completed and 
+          coding implementation is ongoing
+
+Impediments:<br>
+-----------
+       1. No issues are found till now
 
 Daily task Progress:
  
    3. **MSA**- Working on backend shopping cart method<br> 
    
-   5. **TTP**- Working on backend searching product and recommendation product<br> 
+ 
    
