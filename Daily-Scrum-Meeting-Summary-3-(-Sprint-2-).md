@@ -29,11 +29,11 @@ Impediments:<br>
 ## IJM  
 Daily Task Progress:
 -------------------
-       1. Fixed bug in in product offer
+       1. Fixed bug in in product offer and completed it.
 
 Impediments:<br>
 -----------
-       1.Because of covid she couldn't complete todays task.
+       1.Because of sickness couldn't push code in github
 ## RRS  
 Daily Task Progress:
 -------------------
