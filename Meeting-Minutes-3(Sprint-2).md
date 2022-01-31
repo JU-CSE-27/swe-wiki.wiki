@@ -19,10 +19,10 @@ Actions
 
 |           Action                                            |     Allocated team member(s)    |  deadline  |
 |:------------------------------------------------------------|:-------------------------------:|:----------:|
-| Product offer code implementation                 |              IJM                | 13/01/2022 |
+| Solve bug in code,Product offer code completion and gitpush |              IJM                | 13/01/2022 |
 | Payment method code implementation                |              RRS                | 13/01/2022 |
 | Shopping cart code implementation                 |              MSA                | 13/01/2022 |
-| User profile code implementation                  |              MIM                | 13/01/2022 |
+| User profile code implementation and gitpush                 |              MIM                | 13/01/2022 |
 | Events updating and live chatting implementation                  |              TH                 | 13/01/2022 |
 | Search, recommendation product code implementation|              TTP                | 13/01/2022 |
 
