@@ -25,9 +25,9 @@ Impediments:<br>
        1. Change password is not working and Couldn't pushed into github from git bash 
           because some problem arise about connecting branch to remote folder(because of 
           some unexpected reference)
-## IJM  
+## RRS  
 Daily Task Progress:
-------------
+-------------------
        1. Because of covid she couldn't complete todays task and woking cash on delivery and bkash payment method
 
 Impediments:<br>
