@@ -47,8 +47,14 @@ Impediments:<br>
        2. Creating a database according to the features of the product.
 
 
-Daily task Progress:
-   
-   3. **MSA**- Shopping cart feature is completed(coding) and pushed into github <br> 
-   5. **TTP**- Searching product feature is partially completed(coding)<br> 
+## MSA  
+Daily Task Progress:
+------------
+       1. Templates and pricing part completed.
+       2. Working on linking with payment gateway.
+       3. Working on code pushing into Github ecom-akash branch. 
+
+Impediments:<br>
+-----------
+       1. Payment methods need some data from shopping cart,but some confusion arises,have to work on it. 
    
