@@ -34,6 +34,15 @@ Impediments:<br>
 -----------
        1. Bugs on creating live chatting.
 
+## RRS  
+Daily Task Progress:
+------------
+       1.Working on backend payment method and found a github push problem which has been solved later.
+
+Impediments:<br>
+-----------
+       1. Faced some issues in pushing code to github
+
 
 Daily task Progress:
   
