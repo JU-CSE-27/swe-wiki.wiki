@@ -9,8 +9,9 @@ Daily Task Progress:
 
 Impediments:<br>
 -----------
-       1. Couldn't pushed into github from git bash because some problem arise about 
-          connecting branch to remote folder(because of some unexpected reference)
+       1. Change password is not working and Couldn't pushed into github from git bash 
+          because some problem arise about connecting branch to remote folder(because of 
+          some unexpected reference)
 
 
 
