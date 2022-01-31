@@ -34,7 +34,17 @@ Impediments:<br>
 -----------
        1.Because of covid she couldn't complete todays task.
 
+## TTP  
+Daily Task Progress:
+------------
+       1. Integrate app view product with search Html code
+       2. Create a database for products and integrate it with the project.
+       3. Integrated code push into Github ecom-prema branch. 
 
+Impediments:<br>
+-----------
+       1. Faces problem to integrate product view app with my search Html code.
+       2. Creating a database according to the features of the product.
 
 
 Daily task Progress:
