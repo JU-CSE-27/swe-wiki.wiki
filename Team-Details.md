@@ -1,4 +1,4 @@
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/Dept_CSE_JU.png)
+![Capture](https://github.com/JU-CSE-27/swe-wiki/blob/master/resources/Dept_CSE_JU.png)
 
 Mushfika Ikfat Munia (MIM) - 2319 <br/>
 Tazel Hossan(TH) - 1921<br/> 
