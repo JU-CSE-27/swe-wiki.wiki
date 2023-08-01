@@ -1,5 +1,5 @@
 # Documentation Tool:  Sphinx
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/sphinx.jpeg)
+![Capture](https://github.com/JU-CSE-27/swe-wiki/blob/master/resources/sphinx.jpeg)
 
 ### Installation Process:
 Follow the steps showed in the YouTube video below (Link Given):<br/>
