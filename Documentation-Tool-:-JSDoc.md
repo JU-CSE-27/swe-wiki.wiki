@@ -1,5 +1,5 @@
 # Documentation Tool:  JSDoc
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/JSDoc.png)
+![Capture](https://github.com/JU-CSE-27/swe-wiki/blob/master/resources/javadoc.png)
 
 ## Introduction
 #### In this post I'll try to cover everything you need to know to get started with JSDoc. I'll also share with you some other cool stuff I learned about #### it that you might find useful.
@@ -32,7 +32,7 @@ Blog Page: [Using JSDoc](https://dev.to/paulasantamaria/document-your-javascript
 
 ### Source Code Documentation Example:<br/>
 #### Source Code:<br/>
-![Capture](https://github.com/TazelHossan/swe-wiki/blob/main/resources/jsdoc-code.png)
+![Capture](https://github.com/JU-CSE-27/swe-wiki/blob/master/resources/jsdoc-code.png)
 
 #### Other cool stuff about JSDoc Built in support in VSCode﻿:
 * A snippet that builds the JSDoc annotation structure for you when you type /** (and then press enter) before a function declaration.
